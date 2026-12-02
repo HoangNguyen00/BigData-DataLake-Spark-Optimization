@@ -1,0 +1,44 @@
+./.venv/Scripts/python.exe : Setting default log level to "WARN".
+At line:2 char:63
++ ... 'Continue'; ./.venv/Scripts/python.exe src/05_retail_analytics_app.py ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Setting default log level to "WARN".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+SPARK_APP_ID=app-20261202120124-0009
+SPARK_MASTER=spark://127.0.0.1:7077
+SPARK_WEB_UI=http://127.0.0.1:4040
+
+=== RETAIL ANALYTICS - APPLICATION ===
+=== KEY PERFORMANCE INDICATORS ===
+sales_rows 1544
+positive_sales_revenue_gbp 31758.710000
+distinct_invoices 64
+known_customers 39
+units 17889
+
+=== MONTHLY SALES ===
+{'year': 2011, 'month': 11, 'SalesRows': 1544, 'Revenue': Decimal('31758.710000')}
+
+=== TOP COUNTRIES ===
+{'Country': 'France', 'SalesRows': 1544, 'Revenue': Decimal('31758.710000')}
+
+=== TOP PRODUCTS ===
+{'StockCode': '23084', 'Units': 1510, 'Revenue': Decimal('2737.120000')}
+{'StockCode': 'POST', 'Units': 141, 'Revenue': Decimal('2538.000000')}
+{'StockCode': '21731', 'Units': 271, 'Revenue': Decimal('447.150000')}
+{'StockCode': '22423', 'Units': 35, 'Revenue': Decimal('446.250000')}
+{'StockCode': '23480', 'Units': 116, 'Revenue': Decimal('435.000000')}
+{'StockCode': '84879', 'Units': 224, 'Revenue': Decimal('340.160000')}
+{'StockCode': '22326', 'Units': 102, 'Revenue': Decimal('300.900000')}
+{'StockCode': '22492', 'Units': 360, 'Revenue': Decimal('234.000000')}
+{'StockCode': '22727', 'Units': 60, 'Revenue': Decimal('225.000000')}
+{'StockCode': '20750', 'Units': 28, 'Revenue': Decimal('222.600000')}
+
+=== DATA RECONCILIATION ===
+Gold full tables: PASS | Filter scope: PASS
+PRACTICE_05_RESULT=PASS
+SUCCESS: The process with PID 25588 (child process of PID 30632) has been terminated.
+SUCCESS: The process with PID 30632 (child process of PID 14756) has been terminated.
+SUCCESS: The process with PID 14756 (child process of PID 26884) has been terminated.

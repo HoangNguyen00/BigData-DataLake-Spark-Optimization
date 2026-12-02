@@ -1,0 +1,40 @@
+./.venv/Scripts/python.exe : Setting default log level to "WARN".
+At line:2 char:90
++ ... FFERED='1'; ./.venv/Scripts/python.exe src/04_performance_monitoring. ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Setting default log level to "WARN".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/02 11:56:41 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+SPARK_APP_ID=app-20261202115642-0005
+SPARK_MASTER=spark://127.0.0.1:7077
+SPARK_WEB_UI=http://127.0.0.1:4041
+
+=== PERFORMANCE MONITORING ===
+application_id: app-20261202115642-0005
+spark_master: spark://127.0.0.1:7077
+ui_url: http://127.0.0.1:4041
+application_duration_seconds_at_snapshot: 19.018426513671876
+workload_and_collection_seconds: 16.21031049999874
+jobs: 14
+completed_stage_ids: 14
+successful_logical_tasks: 15
+active_worker_executors: 1
+total_worker_cores: 2
+executor_run_time_ms: 5045
+input_records: 613500
+input_bytes: 9675575
+shuffle_read_bytes: 190178
+shuffle_write_bytes: 125358
+jvm_gc_time_ms: 102
+memory_bytes_spilled: 0
+disk_bytes_spilled: 0
+scope: All completed workload stages at snapshot. Highest successful stage attempt; highest successful task attempt per stage/index. Failed/speculative duplicates excluded. Driver excluded from executor/core counts. Duration excludes subsequent UI hold.
+event_log_directory: logs/events04
+cached_rows: 83369
+result: PASS
+PRACTICE_04_RESULT=PASS
+SUCCESS: The process with PID 18204 (child process of PID 15476) has been terminated.
+SUCCESS: The process with PID 15476 (child process of PID 21828) has been terminated.
+SUCCESS: The process with PID 21828 (child process of PID 26200) has been terminated.

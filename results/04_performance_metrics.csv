@@ -1,0 +1,24 @@
+﻿metric,value
+application_id,app-20261202121322-0011
+spark_master,spark://127.0.0.1:7077
+ui_url,http://127.0.0.1:4040
+application_duration_seconds_at_snapshot,15.156607421875
+workload_and_collection_seconds,13.360330899988185
+jobs,14
+completed_stage_ids,14
+successful_logical_tasks,15
+active_worker_executors,1
+total_worker_cores,2
+executor_run_time_ms,4135
+input_records,613500
+input_bytes,9675575
+shuffle_read_bytes,190178
+shuffle_write_bytes,125358
+jvm_gc_time_ms,83
+memory_bytes_spilled,0
+disk_bytes_spilled,0
+scope,All completed workload stages at snapshot. Highest successful stage attempt; highest successful task attempt per stage/index. Failed/speculative duplicates excluded. Driver excluded from executor/core counts. Duration excludes subsequent UI hold.
+event_log_directory,logs/events04
+cached_rows,83369
+unavailable_metric_reasons,{}
+result,PASS

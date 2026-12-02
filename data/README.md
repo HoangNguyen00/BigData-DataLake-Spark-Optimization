@@ -1,0 +1,1 @@
+Dữ liệu không nằm trong Git. Xem docs/DATA_SOURCE.json, docs/DATA_ATTRIBUTION.md và docs/REBUILD_FROM_SOURCE.md. Giữ nguyên hash workbook/CSV; restore_build_inputs.py hỗ trợ tải hoặc dùng cache đã có.

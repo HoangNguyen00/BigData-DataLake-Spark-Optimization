@@ -1,0 +1,121 @@
+{
+  "app_id": "app-20261202115858-0006",
+  "master": "spark://127.0.0.1:7077",
+  "spark_version": "3.5.8",
+  "source_signature": [
+    530104,
+    "10666684.544000",
+    5588376,
+    "6746571736859341714699"
+  ],
+  "warmup_per_method": 1,
+  "measured_runs": 5,
+  "timing_scope": "join/AQE: fresh query construction and collect; cache: collect only; cache materialization excluded",
+  "cache_materialization_seconds": [
+    1.8024526999943191,
+    1.088395800004946,
+    1.351722699997481,
+    1.084700299994438,
+    1.1064099999930477,
+    1.30615280001075
+  ],
+  "cache_cost_includes_warmup": true,
+  "cache_rebuilt_outside_each_cached_measurement": true,
+  "os_cache_reset": false,
+  "aqe_initial_shuffle_partitions": 32,
+  "aqe_coalesced_observed": true,
+  "resource_config": {
+    "executor_cores": 2,
+    "executor_memory": "1g",
+    "cores_max": 2
+  },
+  "methods": [
+    {
+      "experiment": "CACHE OPTIMIZATION",
+      "method": "no_cache",
+      "times_seconds": [
+        0.7157202999951551,
+        0.5117577999917557,
+        0.4735740999894915,
+        0.5211197000026004,
+        0.4740116999892052
+      ],
+      "median_seconds": 0.5117577999917557,
+      "result_match": true
+    },
+    {
+      "experiment": "CACHE OPTIMIZATION",
+      "method": "cache",
+      "times_seconds": [
+        0.6377881999942474,
+        0.47273219999624416,
+        0.3837894000025699,
+        0.4028174000122817,
+        0.4796238999988418
+      ],
+      "median_seconds": 0.47273219999624416,
+      "result_match": true
+    },
+    {
+      "experiment": "BROADCAST JOIN",
+      "method": "sort_merge",
+      "times_seconds": [
+        1.418774999998277,
+        1.4898577999992995,
+        1.3102950000029523,
+        1.1879266999894753,
+        1.4135734000010416
+      ],
+      "plan_marker": "SortMergeJoin",
+      "result_match": true,
+      "output_partitions": 8,
+      "median_seconds": 1.4135734000010416
+    },
+    {
+      "experiment": "BROADCAST JOIN",
+      "method": "broadcast",
+      "times_seconds": [
+        1.2542511000065133,
+        1.4085288000060245,
+        1.2798030999983894,
+        1.2008788999955868,
+        1.10220580000896
+      ],
+      "plan_marker": "BroadcastHashJoin",
+      "result_match": true,
+      "output_partitions": 8,
+      "median_seconds": 1.2542511000065133
+    },
+    {
+      "experiment": "ADAPTIVE QUERY EXECUTION",
+      "method": "aqe_off",
+      "times_seconds": [
+        3.466929300004267,
+        3.8539945000084117,
+        5.411976300005335,
+        3.586963099995046,
+        3.571762299994589
+      ],
+      "plan_marker": "Exchange",
+      "result_match": true,
+      "output_partitions": 32,
+      "median_seconds": 3.586963099995046
+    },
+    {
+      "experiment": "ADAPTIVE QUERY EXECUTION",
+      "method": "aqe_on",
+      "times_seconds": [
+        1.0428831000026548,
+        0.7485256000072695,
+        0.7118140999955358,
+        0.8980604999960633,
+        0.7374908999918262
+      ],
+      "plan_marker": "AdaptiveSparkPlan",
+      "result_match": true,
+      "output_partitions": 1,
+      "median_seconds": 0.7485256000072695
+    }
+  ],
+  "result": "PASS"
+}

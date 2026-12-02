@@ -1,0 +1,113 @@
+{
+  "spark_version": "3.5.8",
+  "spark_master": "spark://127.0.0.1:7077",
+  "app_id": "app-20261202114519-0003",
+  "source_rows": 530104,
+  "query": "2011-11; group by Country; count and sum Revenue",
+  "query_rows": 83369,
+  "query_revenue_gbp": "1509496.330000",
+  "runs": 5,
+  "warmup_per_method": 1,
+  "os_cache_reset": false,
+  "candidate_files_partitioned": 1,
+  "methods": [
+    {
+      "name": "A_CSV",
+      "format": "csv",
+      "compression": "none",
+      "partitioned": false,
+      "rows": 530104,
+      "revenue_gbp": "10666684.544000",
+      "quantity_sum": 5588376,
+      "row_hash_sum": "6746571736859341714699",
+      "data_files": 2,
+      "bytes": 64749280,
+      "MiB": 61.749725341796875,
+      "signature_match": true,
+      "times_seconds": [
+        0.585660500000813,
+        0.5211310000013327,
+        0.5344582999969134,
+        0.5246526999981143,
+        0.5015449000056833
+      ],
+      "saving_vs_csv_percent": 0.0,
+      "median_seconds": 0.5246526999981143,
+      "speedup_vs_csv": 1.0
+    },
+    {
+      "name": "B_Parquet_None",
+      "format": "parquet",
+      "compression": "uncompressed",
+      "partitioned": false,
+      "rows": 530104,
+      "revenue_gbp": "10666684.544000",
+      "quantity_sum": 5588376,
+      "row_hash_sum": "6746571736859341714699",
+      "data_files": 2,
+      "bytes": 13456467,
+      "MiB": 12.833086967468262,
+      "signature_match": true,
+      "times_seconds": [
+        0.36405600000580307,
+        0.3279062000074191,
+        0.3473416999913752,
+        0.28470700001344085,
+        0.3333353999914834
+      ],
+      "saving_vs_csv_percent": 79.2175804889259,
+      "median_seconds": 0.3333353999914834,
+      "speedup_vs_csv": 1.573948341554839
+    },
+    {
+      "name": "C_Parquet_Snappy",
+      "format": "parquet",
+      "compression": "snappy",
+      "partitioned": false,
+      "rows": 530104,
+      "revenue_gbp": "10666684.544000",
+      "quantity_sum": 5588376,
+      "row_hash_sum": "6746571736859341714699",
+      "data_files": 2,
+      "bytes": 8087331,
+      "MiB": 7.712679862976074,
+      "signature_match": true,
+      "times_seconds": [
+        0.4026350000058301,
+        0.340816600000835,
+        0.30510649998905137,
+        0.29739199999312405,
+        0.28157810000993777
+      ],
+      "saving_vs_csv_percent": 87.50977462606534,
+      "median_seconds": 0.30510649998905137,
+      "speedup_vs_csv": 1.7195723461051837,
+      "partition_filters": ""
+    },
+    {
+      "name": "D_Snappy_Partition",
+      "format": "parquet",
+      "compression": "snappy",
+      "partitioned": true,
+      "rows": 530104,
+      "revenue_gbp": "10666684.544000",
+      "quantity_sum": 5588376,
+      "row_hash_sum": "6746571736859341714699",
+      "data_files": 13,
+      "bytes": 5465707,
+      "MiB": 5.2125043869018555,
+      "signature_match": true,
+      "times_seconds": [
+        0.38333879999117926,
+        0.3221946999983629,
+        0.29933550000714604,
+        0.34998369999811985,
+        0.28763019999314565
+      ],
+      "saving_vs_csv_percent": 91.55865980285805,
+      "median_seconds": 0.3221946999983629,
+      "speedup_vs_csv": 1.6283716026389634,
+      "partition_filters": "isnotnull(year#2168), isnotnull(month#2169), (year#2168 = 2011), (month#2169 = 11)"
+    }
+  ]
+}

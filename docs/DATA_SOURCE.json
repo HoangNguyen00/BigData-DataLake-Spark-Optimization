@@ -1,0 +1,88 @@
+{
+  "source": "UCI Online Retail",
+  "url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "license": "CC BY 4.0; Chen (2015), DOI 10.24432/C5BW33",
+  "files": [
+    {
+      "file": "Online Retail.xlsx",
+      "bytes": 23715344,
+      "sha256": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d"
+    },
+    {
+      "file": "online_retail.csv",
+      "bytes": 47758972,
+      "sha256": "50e9f56b0ee4bd0662a397c68295f48945972135f57322cd5208f4f809eb67ac"
+    }
+  ],
+  "schema": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "InvoiceNo",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "StockCode",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Description",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Quantity",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "InvoiceDate",
+        "type": "timestamp",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "UnitPrice",
+        "type": "decimal(18,6)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CustomerID",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Country",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Revenue",
+        "type": "decimal(28,6)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "year",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "month",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  }
+}

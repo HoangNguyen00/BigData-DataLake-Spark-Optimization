@@ -1,0 +1,34 @@
+{
+  "spark_version": "3.5.8",
+  "spark_master": "spark://127.0.0.1:7077",
+  "app_id": "app-20261202113702-0002",
+  "bronze_rows": 541909,
+  "bronze_sha256": "50e9f56b0ee4bd0662a397c68295f48945972135f57322cd5208f4f809eb67ac",
+  "quality_counts": {
+    "CANCELLED_INVOICE": 9288,
+    "NON_POSITIVE_QUANTITY": 1336,
+    "NON_POSITIVE_PRICE": 1181,
+    "VALID_SALE": 530104
+  },
+  "silver_rows": 530104,
+  "excluded_rows": 11805,
+  "missing_customer_retained": 132220,
+  "missing_description_retained": 0,
+  "partition_dirs": [
+    "year=2010/month=12",
+    "year=2011/month=1",
+    "year=2011/month=10",
+    "year=2011/month=11",
+    "year=2011/month=12",
+    "year=2011/month=2",
+    "year=2011/month=3",
+    "year=2011/month=4",
+    "year=2011/month=5",
+    "year=2011/month=6",
+    "year=2011/month=7",
+    "year=2011/month=8",
+    "year=2011/month=9"
+  ],
+  "revenue_gbp": "10666684.544000",
+  "gold_reconciliation": "PASS"
+}

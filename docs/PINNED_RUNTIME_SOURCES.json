@@ -1,0 +1,62 @@
+[
+  {
+    "file": "vcredist2010_x64.exe",
+    "url": "https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x64.exe",
+    "bytes": 10277328,
+    "sha256": "f3b7a76d84d23f91957aa18456a14b4e90609e4ce8194c5653384ed38dada6f3"
+  },
+  {
+    "file": "java.zip",
+    "url": "https://aka.ms/download-jdk/microsoft-jdk-17.0.21.1-1-windows-x64.zip",
+    "bytes": 187838519,
+    "sha256": "364901796b376c427b4a0ff1caebc7ed37c0b055d6a1846b2e2258fc3b166683"
+  },
+  {
+    "file": "java.sha256.txt",
+    "url": "https://aka.ms/download-jdk/microsoft-jdk-17.0.21.1-1-windows-x64.zip.sha256sum.txt",
+    "bytes": 105,
+    "sha256": "a67eee2ed7a3ffa02f8c14ef02d75346b41d52871a378720ed20381a6e8eec97"
+  },
+  {
+    "file": "python-3.11.9-embed-amd64.zip",
+    "url": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip",
+    "bytes": 11249023,
+    "sha256": "009d6bf7e3b2ddca3d784fa09f90fe54336d5b60f0e0f305c37f400bf83cfd3b"
+  },
+  {
+    "file": "python-release.json",
+    "url": "https://www.python.org/ftp/python/3.11.9/windows-3.11.9.json",
+    "bytes": 10395,
+    "sha256": "4c7835f4258301aeb8a9e228c4c69325166a35c807f84e12df77658c2ce53584"
+  },
+  {
+    "file": "python-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.11.9/LICENSE",
+    "bytes": 13936,
+    "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+  },
+  {
+    "file": "hadoop-Apache-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/apache/hadoop/rel/release-3.3.5/LICENSE.txt",
+    "bytes": 15217,
+    "sha256": "fa8e3b89be48cb181a94c68f24e108606faeed435d4fed4550c52c2cb7221e85"
+  },
+  {
+    "file": "hadoop-Apache-NOTICE.txt",
+    "url": "https://raw.githubusercontent.com/apache/hadoop/rel/release-3.3.5/NOTICE.txt",
+    "bytes": 1541,
+    "sha256": "bd8d44431e4ce7a8d03d194d6d11f6d1b3206de594885825ef7ce98ee40c456e"
+  },
+  {
+    "file": "hadoop-upstream.dll",
+    "url": "https://raw.githubusercontent.com/cdarlint/winutils/master/hadoop-3.3.5/bin/hadoop.dll",
+    "bytes": 84992,
+    "sha256": "d3dd64afdc85f2a7eb5345abf2ecaa744b0a157de40859313337d47f81ee1c7b"
+  },
+  {
+    "file": "winutils-upstream.exe",
+    "url": "https://raw.githubusercontent.com/cdarlint/winutils/master/hadoop-3.3.5/bin/winutils.exe",
+    "bytes": 112640,
+    "sha256": "a0ca6e358357c41ef56ebdb02c38e4a4d55da7ca7a13001678bb2ef7d644adea"
+  }
+]

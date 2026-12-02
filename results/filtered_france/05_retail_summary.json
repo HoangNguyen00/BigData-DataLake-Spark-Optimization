@@ -1,0 +1,88 @@
+{
+  "app_id": "app-20261202120124-0009",
+  "master": "spark://127.0.0.1:7077",
+  "filters": {
+    "year": 2011,
+    "month": 11,
+    "country": "France"
+  },
+  "kpi": {
+    "sales_rows": 1544,
+    "positive_sales_revenue_gbp": "31758.710000",
+    "distinct_invoices": 64,
+    "known_customers": 39,
+    "units": 17889
+  },
+  "gold_full_reconciliation": "PASS",
+  "filtered_scope_reconciliation": "PASS",
+  "revenue_definition": "Positive valid sales, GBP; not net revenue or profit",
+  "optimizations": "Partitioned Snappy Silver; partition filters; cache reused aggregates; AQE enabled",
+  "monthly_sales": [
+    {
+      "year": 2011,
+      "month": 11,
+      "SalesRows": 1544,
+      "Revenue": "31758.710000"
+    }
+  ],
+  "top_countries": [
+    {
+      "Country": "France",
+      "SalesRows": 1544,
+      "Revenue": "31758.710000"
+    }
+  ],
+  "top_products": [
+    {
+      "StockCode": "23084",
+      "Units": 1510,
+      "Revenue": "2737.120000"
+    },
+    {
+      "StockCode": "POST",
+      "Units": 141,
+      "Revenue": "2538.000000"
+    },
+    {
+      "StockCode": "21731",
+      "Units": 271,
+      "Revenue": "447.150000"
+    },
+    {
+      "StockCode": "22423",
+      "Units": 35,
+      "Revenue": "446.250000"
+    },
+    {
+      "StockCode": "23480",
+      "Units": 116,
+      "Revenue": "435.000000"
+    },
+    {
+      "StockCode": "84879",
+      "Units": 224,
+      "Revenue": "340.160000"
+    },
+    {
+      "StockCode": "22326",
+      "Units": 102,
+      "Revenue": "300.900000"
+    },
+    {
+      "StockCode": "22492",
+      "Units": 360,
+      "Revenue": "234.000000"
+    },
+    {
+      "StockCode": "22727",
+      "Units": 60,
+      "Revenue": "225.000000"
+    },
+    {
+      "StockCode": "20750",
+      "Units": 28,
+      "Revenue": "222.600000"
+    }
+  ],
+  "result": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+
+  "result": "PASS",
+
+  "phase": "post",
+
+  "kit": "${PROJECT_ROOT}\\portable_build\\test_clean\\kit",
+
+  "network": "pip no-index/no-cache; HTTP(S) proxies blackholed for this harness, loopback allowed; Windows network not disabled"
+
+}

@@ -1,0 +1,101 @@
+no_cache
+*(3) Sort [Country#7 ASC NULLS FIRST], true, 0
++- Exchange rangepartitioning(Country#7 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=131]
+   +- *(2) HashAggregate(keys=[Country#7], functions=[count(1), sum(Revenue#8)], output=[Country#7, SalesRows#105L, Revenue#107])
+      +- Exchange hashpartitioning(Country#7, 8), ENSURE_REQUIREMENTS, [plan_id=127]
+         +- *(1) HashAggregate(keys=[Country#7], functions=[partial_count(1), partial_sum(Revenue#8)], output=[Country#7, count#114L, sum#115, isEmpty#116])
+            +- *(1) Project [Country#7, Revenue#8]
+               +- *(1) ColumnarToRow
+                  +- FileScan parquet [Country#7,Revenue#8,year#9,month#10] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/${PROJECT_ROOT}/datalake/silver/sales], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<Country:string,Revenue:decimal(28,6)>
+
+
+cache
+*(3) Sort [Country#7 ASC NULLS FIRST], true, 0
++- Exchange rangepartitioning(Country#7 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=209]
+   +- *(2) HashAggregate(keys=[Country#7], functions=[count(1), sum(Revenue#8)], output=[Country#7, SalesRows#481L, Revenue#483])
+      +- Exchange hashpartitioning(Country#7, 8), ENSURE_REQUIREMENTS, [plan_id=205]
+         +- *(1) HashAggregate(keys=[Country#7], functions=[partial_count(1), partial_sum(Revenue#8)], output=[Country#7, count#655L, sum#656, isEmpty#657])
+            +- InMemoryTableScan [Country#7, Revenue#8]
+                  +- InMemoryRelation [InvoiceNo#0, StockCode#1, Description#2, Quantity#3, InvoiceDate#4, UnitPrice#5, CustomerID#6, Country#7, Revenue#8, year#9, month#10], StorageLevel(disk, memory, deserialized, 1 replicas)
+                        +- *(1) ColumnarToRow
+                           +- FileScan parquet [InvoiceNo#0,StockCode#1,Description#2,Quantity#3,InvoiceDate#4,UnitPrice#5,CustomerID#6,Country#7,Revenue#8,year#9,month#10] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/${PROJECT_ROOT}/datalake/silver/sales], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<InvoiceNo:string,StockCode:string,Description:string,Quantity:int,InvoiceDate:timestamp,Un...
+
+
+sort_merge
+*(6) Sort [CountryLabel#4180 ASC NULLS FIRST], true, 0
++- Exchange rangepartitioning(CountryLabel#4180 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=1114]
+   +- *(5) HashAggregate(keys=[CountryLabel#4180], functions=[count(1), sum(Revenue#8)], output=[CountryLabel#4180, SalesRows#4234L, Revenue#4236])
+      +- *(5) HashAggregate(keys=[CountryLabel#4180], functions=[partial_count(1), partial_sum(Revenue#8)], output=[CountryLabel#4180, count#4243L, sum#4244, isEmpty#4245])
+         +- *(5) Project [Revenue#8, CountryLabel#4180]
+            +- *(5) SortMergeJoin [Country#7], [Country#4204], Inner
+               :- *(2) Sort [Country#7 ASC NULLS FIRST], false, 0
+               :  +- Exchange hashpartitioning(Country#7, 8), ENSURE_REQUIREMENTS, [plan_id=1092]
+               :     +- *(1) Project [Country#7, Revenue#8]
+               :        +- *(1) Filter isnotnull(Country#7)
+               :           +- *(1) ColumnarToRow
+               :              +- FileScan parquet [Country#7,Revenue#8,year#9,month#10] Batched: true, DataFilters: [isnotnull(Country#7)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/${PROJECT_ROOT}/datalake/silver/sales], PartitionFilters: [], PushedFilters: [IsNotNull(Country)], ReadSchema: struct<Country:string,Revenue:decimal(28,6)>
+               +- *(4) Sort [Country#4204 ASC NULLS FIRST], false, 0
+                  +- *(4) HashAggregate(keys=[Country#4204], functions=[], output=[Country#4204, CountryLabel#4180])
+                     +- Exchange hashpartitioning(Country#4204, 8), ENSURE_REQUIREMENTS, [plan_id=1103]
+                        +- *(3) HashAggregate(keys=[Country#4204], functions=[], output=[Country#4204])
+                           +- *(3) Project [Country#4204]
+                              +- *(3) Filter isnotnull(Country#4204)
+                                 +- *(3) ColumnarToRow
+                                    +- FileScan parquet [Country#4204,year#4206,month#4207] Batched: true, DataFilters: [isnotnull(Country#4204)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/${PROJECT_ROOT}/datalake/silver/sales], PartitionFilters: [], PushedFilters: [IsNotNull(Country)], ReadSchema: struct<Country:string>
+
+
+broadcast
+*(4) Sort [CountryLabel#4180 ASC NULLS FIRST], true, 0
++- Exchange rangepartitioning(CountryLabel#4180 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=1252]
+   +- *(3) HashAggregate(keys=[CountryLabel#4180], functions=[count(1), sum(Revenue#8)], output=[CountryLabel#4180, SalesRows#4289L, Revenue#4291])
+      +- *(3) HashAggregate(keys=[CountryLabel#4180], functions=[partial_count(1), partial_sum(Revenue#8)], output=[CountryLabel#4180, count#4298L, sum#4299, isEmpty#4300])
+         +- *(3) Project [Revenue#8, CountryLabel#4180]
+            +- *(3) BroadcastHashJoin [Country#7], [Country#4259], Inner, BuildLeft, false
+               :- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=1236]
+               :  +- *(1) Project [Country#7, Revenue#8]
+               :     +- *(1) Filter isnotnull(Country#7)
+               :        +- *(1) ColumnarToRow
+               :           +- FileScan parquet [Country#7,Revenue#8,year#9,month#10] Batched: true, DataFilters: [isnotnull(Country#7)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/${PROJECT_ROOT}/datalake/silver/sales], PartitionFilters: [], PushedFilters: [IsNotNull(Country)], ReadSchema: struct<Country:string,Revenue:decimal(28,6)>
+               +- *(3) HashAggregate(keys=[Country#4259], functions=[], output=[Country#4259, CountryLabel#4180])
+                  +- Exchange hashpartitioning(Country#4259, 8), ENSURE_REQUIREMENTS, [plan_id=1244]
+                     +- *(2) HashAggregate(keys=[Country#4259], functions=[], output=[Country#4259])
+                        +- *(2) Project [Country#4259]
+                           +- *(2) Filter isnotnull(Country#4259)
+                              +- *(2) ColumnarToRow
+                                 +- FileScan parquet [Country#4259,year#4261,month#4262] Batched: true, DataFilters: [isnotnull(Country#4259)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/${PROJECT_ROOT}/datalake/silver/sales], PartitionFilters: [], PushedFilters: [IsNotNull(Country)], ReadSchema: struct<Country:string>
+
+
+aqe_off
+*(3) Sort [StockCode#1 ASC NULLS FIRST], true, 0
++- Exchange rangepartitioning(StockCode#1 ASC NULLS FIRST, 32), ENSURE_REQUIREMENTS, [plan_id=2719]
+   +- *(2) HashAggregate(keys=[StockCode#1], functions=[sum(Revenue#8), sum(Quantity#3)], output=[StockCode#1, Revenue#4869, Units#4871L])
+      +- Exchange hashpartitioning(StockCode#1, 32), ENSURE_REQUIREMENTS, [plan_id=2715]
+         +- *(1) HashAggregate(keys=[StockCode#1], functions=[partial_sum(Revenue#8), partial_sum(Quantity#3)], output=[StockCode#1, sum#4878, isEmpty#4879, sum#4880L])
+            +- *(1) Project [StockCode#1, Quantity#3, Revenue#8]
+               +- *(1) ColumnarToRow
+                  +- FileScan parquet [StockCode#1,Quantity#3,Revenue#8,year#9,month#10] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/${PROJECT_ROOT}/datalake/silver/sales], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<StockCode:string,Quantity:int,Revenue:decimal(28,6)>
+
+
+aqe_on
+AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   *(3) Sort [StockCode#1 ASC NULLS FIRST], true, 0
+   +- AQEShuffleRead coalesced
+      +- ShuffleQueryStage 1
+         +- Exchange rangepartitioning(StockCode#1 ASC NULLS FIRST, 32), ENSURE_REQUIREMENTS, [plan_id=2811]
+            +- *(2) HashAggregate(keys=[StockCode#1], functions=[sum(Revenue#8), sum(Quantity#3)], output=[StockCode#1, Revenue#4902, Units#4904L])
+               +- AQEShuffleRead coalesced
+                  +- ShuffleQueryStage 0
+                     +- Exchange hashpartitioning(StockCode#1, 32), ENSURE_REQUIREMENTS, [plan_id=2781]
+                        +- *(1) HashAggregate(keys=[StockCode#1], functions=[partial_sum(Revenue#8), partial_sum(Quantity#3)], output=[StockCode#1, sum#4911, isEmpty#4912, sum#4913L])
+                           +- *(1) Project [StockCode#1, Quantity#3, Revenue#8]
+                              +- *(1) ColumnarToRow
+                                 +- FileScan parquet [StockCode#1,Quantity#3,Revenue#8,year#9,month#10] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/${PROJECT_ROOT}/datalake/silver/sales], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<StockCode:string,Quantity:int,Revenue:decimal(28,6)>
++- == Initial Plan ==
+   Sort [StockCode#1 ASC NULLS FIRST], true, 0
+   +- Exchange rangepartitioning(StockCode#1 ASC NULLS FIRST, 32), ENSURE_REQUIREMENTS, [plan_id=2759]
+      +- HashAggregate(keys=[StockCode#1], functions=[sum(Revenue#8), sum(Quantity#3)], output=[StockCode#1, Revenue#4902, Units#4904L])
+         +- Exchange hashpartitioning(StockCode#1, 32), ENSURE_REQUIREMENTS, [plan_id=2756]
+            +- HashAggregate(keys=[StockCode#1], functions=[partial_sum(Revenue#8), partial_sum(Quantity#3)], output=[StockCode#1, sum#4911, isEmpty#4912, sum#4913L])
+               +- Project [StockCode#1, Quantity#3, Revenue#8]
+                  +- FileScan parquet [StockCode#1,Quantity#3,Revenue#8,year#9,month#10] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/${PROJECT_ROOT}/datalake/silver/sales], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<StockCode:string,Quantity:int,Revenue:decimal(28,6)>

@@ -1,0 +1,159 @@
+PROJECT_ROOT=${PROJECT_ROOT}
+PYSPARK_PYTHON=${PROJECT_ROOT}\.venv\Scripts\python.exe
+SPARK_HOME=${PROJECT_ROOT}\.venv\Lib\site-packages\pyspark
+HADOOP_HOME=${PROJECT_ROOT}\tools\hadoop-3.3.5
+PROJECT_ENV=PASS
+MASTER=spark://127.0.0.1:7077
+MASTER_UI=http://127.0.0.1:8080
+WORKER_UI=http://127.0.0.1:8081
+ALIVE_WORKERS=1
+
+id                                    host      cores memory state
+--                                    ----      ----- ------ -----
+worker-20261202113055-127.0.0.1-59779 127.0.0.1     2   2048 ALIVE
+
+
+CLUSTER_CHECK=PASS
+python.exe : Setting default log level to "WARN".
+At ${PROJECT_ROOT}\scripts\run_remaining_practices.ps1:10 char:5
++     & $python (Join-Path $projectRoot ('src\' + $item[1])) 2>&1 | Tee ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Setting default log level to "WARN".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+SPARK_APP_ID=app-20261202115858-0006
+SPARK_MASTER=spark://127.0.0.1:7077
+SPARK_WEB_UI=http://127.0.0.1:4040
+
+=== CACHE OPTIMIZATION ===
+{'experiment': 'CACHE OPTIMIZATION', 'method': 'no_cache', 'times_seconds': [0.7157202999951551, 0.5117577999917557, 0.4735740999894915, 0.5211197000026004, 0.4740116999892052], 'median_seconds': 0.5117577999917557, 'result_match': True}
+{'experiment': 'CACHE OPTIMIZATION', 'method': 'cache', 'times_seconds': [0.6377881999942474, 0.47273219999624416, 0.3837894000025699, 0.4028174000122817, 0.4796238999988418], 'median_seconds': 0.47273219999624416, 'result_match': True}
+CACHE_MATERIALIZATION_SECONDS=[1.8024526999943191, 1.088395800004946, 1.351722699997481, 1.084700299994438, 1.1064099999930477, 1.30615280001075]
+
+=== BROADCAST JOIN ===
+{'experiment': 'BROADCAST JOIN', 'method': 'sort_merge', 'times_seconds': [1.418774999998277, 1.4898577999992995, 1.3102950000029523, 1.1879266999894753, 1.4135734000010416], 'plan_marker': 'SortMergeJoin', 'result_match': True, 'output_partitions': 8, 'median_seconds': 1.4135734000010416}
+{'experiment': 'BROADCAST JOIN', 'method': 'broadcast', 'times_seconds': [1.2542511000065133, 1.4085288000060245, 1.2798030999983894, 1.2008788999955868, 1.10220580000896], 'plan_marker': 'BroadcastHashJoin', 'result_match': True, 'output_partitions': 8, 'median_seconds': 1.2542511000065133}
+
+=== ADAPTIVE QUERY EXECUTION ===
+{'experiment': 'ADAPTIVE QUERY EXECUTION', 'method': 'aqe_off', 'times_seconds': [3.466929300004267, 3.8539945000084117, 5.411976300005335, 3.586963099995046, 3.571762299994589], 'plan_marker': 'Exchange', 'result_match': True, 'output_partitions': 32, 'median_seconds': 3.586963099995046}
+{'experiment': 'ADAPTIVE QUERY EXECUTION', 'method': 'aqe_on', 'times_seconds': [1.0428831000026548, 0.7485256000072695, 0.7118140999955358, 0.8980604999960633, 0.7374908999918262], 'plan_marker': 'AdaptiveSparkPlan', 'result_match': True, 'output_partitions': 1, 'median_seconds': 0.7485256000072695}
+AQE_COALESCED=True
+
+=== PERFORMANCE SUMMARY ===
+no_cache 0.5117577999917557
+cache 0.47273219999624416
+sort_merge 1.4135734000010416
+broadcast 1.2542511000065133
+aqe_off 3.586963099995046
+aqe_on 0.7485256000072695
+PRACTICE_03_RESULT=PASS
+SUCCESS: The process with PID 11016 (child process of PID 29008) has been terminated.
+SUCCESS: The process with PID 29008 (child process of PID 28108) has been terminated.
+SUCCESS: The process with PID 28108 (child process of PID 13912) has been terminated.
+python.exe : Setting default log level to "WARN".
+At ${PROJECT_ROOT}\scripts\run_remaining_practices.ps1:10 char:5
++     & $python (Join-Path $projectRoot ('src\' + $item[1])) 2>&1 | Tee ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Setting default log level to "WARN".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+SPARK_APP_ID=app-20261202120019-0007
+SPARK_MASTER=spark://127.0.0.1:7077
+SPARK_WEB_UI=http://127.0.0.1:4040
+
+=== PERFORMANCE MONITORING ===
+application_id: app-20261202120019-0007
+spark_master: spark://127.0.0.1:7077
+ui_url: http://127.0.0.1:4040
+application_duration_seconds_at_snapshot: 19.194608154296876
+workload_and_collection_seconds: 17.032539599997108
+jobs: 14
+completed_stage_ids: 14
+successful_logical_tasks: 15
+active_worker_executors: 1
+total_worker_cores: 2
+executor_run_time_ms: 5636
+input_records: 613500
+input_bytes: 9675575
+shuffle_read_bytes: 190178
+shuffle_write_bytes: 125358
+jvm_gc_time_ms: 124
+memory_bytes_spilled: 0
+disk_bytes_spilled: 0
+scope: All completed workload stages at snapshot. Highest successful stage attempt; highest successful task attempt per stage/index. Failed/speculative duplicates excluded. Driver excluded from executor/core counts. Duration excludes subsequent UI hold.
+event_log_directory: logs/events04
+cached_rows: 83369
+unavailable_metric_reasons: {}
+result: PASS
+PRACTICE_04_RESULT=PASS
+SUCCESS: The process with PID 2716 (child process of PID 26936) has been terminated.
+SUCCESS: The process with PID 26936 (child process of PID 24128) has been terminated.
+SUCCESS: The process with PID 24128 (child process of PID 8660) has been terminated.
+python.exe : Setting default log level to "WARN".
+At ${PROJECT_ROOT}\scripts\run_remaining_practices.ps1:10 char:5
++     & $python (Join-Path $projectRoot ('src\' + $item[1])) 2>&1 | Tee ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Setting default log level to "WARN".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+SPARK_APP_ID=app-20261202120042-0008
+SPARK_MASTER=spark://127.0.0.1:7077
+SPARK_WEB_UI=http://127.0.0.1:4040
+
+=== RETAIL ANALYTICS - APPLICATION ===
+=== KEY PERFORMANCE INDICATORS ===
+sales_rows 530104
+positive_sales_revenue_gbp 10666684.544000
+distinct_invoices 19960
+known_customers 4338
+units 5588376
+
+=== MONTHLY SALES ===
+{'year': 2010, 'month': 12, 'SalesRows': 41480, 'Revenue': Decimal('823746.140000')}
+{'year': 2011, 'month': 1, 'SalesRows': 34306, 'Revenue': Decimal('691364.560000')}
+{'year': 2011, 'month': 2, 'SalesRows': 27105, 'Revenue': Decimal('523631.890000')}
+{'year': 2011, 'month': 3, 'SalesRows': 35803, 'Revenue': Decimal('717639.360000')}
+{'year': 2011, 'month': 4, 'SalesRows': 29096, 'Revenue': Decimal('537808.621000')}
+{'year': 2011, 'month': 5, 'SalesRows': 36164, 'Revenue': Decimal('770536.020000')}
+{'year': 2011, 'month': 6, 'SalesRows': 35977, 'Revenue': Decimal('761739.900000')}
+{'year': 2011, 'month': 7, 'SalesRows': 38645, 'Revenue': Decimal('719221.191000')}
+{'year': 2011, 'month': 8, 'SalesRows': 34483, 'Revenue': Decimal('759138.380000')}
+{'year': 2011, 'month': 9, 'SalesRows': 49261, 'Revenue': Decimal('1058590.172000')}
+{'year': 2011, 'month': 10, 'SalesRows': 59304, 'Revenue': Decimal('1154979.300000')}
+{'year': 2011, 'month': 11, 'SalesRows': 83369, 'Revenue': Decimal('1509496.330000')}
+{'year': 2011, 'month': 12, 'SalesRows': 25111, 'Revenue': Decimal('638792.680000')}
+
+=== TOP COUNTRIES ===
+{'Country': 'United Kingdom', 'SalesRows': 485123, 'Revenue': Decimal('9025222.084000')}
+{'Country': 'Netherlands', 'SalesRows': 2359, 'Revenue': Decimal('285446.340000')}
+{'Country': 'EIRE', 'SalesRows': 7890, 'Revenue': Decimal('283453.960000')}
+{'Country': 'Germany', 'SalesRows': 9040, 'Revenue': Decimal('228867.140000')}
+{'Country': 'France', 'SalesRows': 8407, 'Revenue': Decimal('209715.110000')}
+{'Country': 'Australia', 'SalesRows': 1182, 'Revenue': Decimal('138521.310000')}
+{'Country': 'Spain', 'SalesRows': 2484, 'Revenue': Decimal('61577.110000')}
+{'Country': 'Switzerland', 'SalesRows': 1966, 'Revenue': Decimal('57089.900000')}
+{'Country': 'Belgium', 'SalesRows': 2031, 'Revenue': Decimal('41196.340000')}
+{'Country': 'Sweden', 'SalesRows': 451, 'Revenue': Decimal('38378.330000')}
+
+=== TOP PRODUCTS ===
+{'StockCode': 'DOT', 'Units': 706, 'Revenue': Decimal('206248.770000')}
+{'StockCode': '22423', 'Units': 13879, 'Revenue': Decimal('174484.740000')}
+{'StockCode': '23843', 'Units': 80995, 'Revenue': Decimal('168469.600000')}
+{'StockCode': '85123A', 'Units': 37660, 'Revenue': Decimal('104518.800000')}
+{'StockCode': '47566', 'Units': 18295, 'Revenue': Decimal('99504.330000')}
+{'StockCode': '85099B', 'Units': 48474, 'Revenue': Decimal('94340.050000')}
+{'StockCode': '23166', 'Units': 78033, 'Revenue': Decimal('81700.920000')}
+{'StockCode': 'M', 'Units': 7224, 'Revenue': Decimal('78110.270000')}
+{'StockCode': 'POST', 'Units': 3150, 'Revenue': Decimal('78101.880000')}
+{'StockCode': '23084', 'Units': 30788, 'Revenue': Decimal('66964.990000')}
+
+=== DATA RECONCILIATION ===
+Gold full tables: PASS | Filter scope: PASS
+PRACTICE_05_RESULT=PASS
+SUCCESS: The process with PID 20904 (child process of PID 1828) has been terminated.
+SUCCESS: The process with PID 1828 (child process of PID 23668) has been terminated.
+SUCCESS: The process with PID 23668 (child process of PID 25180) has been terminated.
+REMAINING_PRACTICES=PASS; cluster remains running.

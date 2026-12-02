@@ -1,0 +1,1 @@
+Tất cả src/*.py được sao chép nguyên byte. Chỉ bản sao tài liệu, JSON/TXT/log được chuẩn hóa đường dẫn PROJECT_ROOT/PYTHON_HOME/USER_HOME; số liệu thực nghiệm không thay đổi. Không sao chép 24 ảnh, runtime, raw/Data Lake, cache hay ZIP. Danh sách tệp, checksum và phép kiểm tra trong docs/PROJECT_STRUCTURE.md và docs/REPOSITORY_FILES.json. Không chỉnh sửa log gốc.

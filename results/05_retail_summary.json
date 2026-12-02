@@ -1,0 +1,205 @@
+{
+  "app_id": "app-20261202122052-0013",
+  "master": "spark://127.0.0.1:7077",
+  "filters": {
+    "year": null,
+    "month": null,
+    "country": null
+  },
+  "kpi": {
+    "sales_rows": 530104,
+    "positive_sales_revenue_gbp": "10666684.544000",
+    "distinct_invoices": 19960,
+    "known_customers": 4338,
+    "units": 5588376
+  },
+  "gold_full_reconciliation": "PASS",
+  "filtered_scope_reconciliation": "PASS",
+  "revenue_definition": "Positive valid sales, GBP; not net revenue or profit",
+  "optimizations": "Partitioned Snappy Silver; partition filters; cache reused aggregates; AQE enabled",
+  "monthly_sales": [
+    {
+      "year": 2010,
+      "month": 12,
+      "SalesRows": 41480,
+      "Revenue": "823746.140000"
+    },
+    {
+      "year": 2011,
+      "month": 1,
+      "SalesRows": 34306,
+      "Revenue": "691364.560000"
+    },
+    {
+      "year": 2011,
+      "month": 2,
+      "SalesRows": 27105,
+      "Revenue": "523631.890000"
+    },
+    {
+      "year": 2011,
+      "month": 3,
+      "SalesRows": 35803,
+      "Revenue": "717639.360000"
+    },
+    {
+      "year": 2011,
+      "month": 4,
+      "SalesRows": 29096,
+      "Revenue": "537808.621000"
+    },
+    {
+      "year": 2011,
+      "month": 5,
+      "SalesRows": 36164,
+      "Revenue": "770536.020000"
+    },
+    {
+      "year": 2011,
+      "month": 6,
+      "SalesRows": 35977,
+      "Revenue": "761739.900000"
+    },
+    {
+      "year": 2011,
+      "month": 7,
+      "SalesRows": 38645,
+      "Revenue": "719221.191000"
+    },
+    {
+      "year": 2011,
+      "month": 8,
+      "SalesRows": 34483,
+      "Revenue": "759138.380000"
+    },
+    {
+      "year": 2011,
+      "month": 9,
+      "SalesRows": 49261,
+      "Revenue": "1058590.172000"
+    },
+    {
+      "year": 2011,
+      "month": 10,
+      "SalesRows": 59304,
+      "Revenue": "1154979.300000"
+    },
+    {
+      "year": 2011,
+      "month": 11,
+      "SalesRows": 83369,
+      "Revenue": "1509496.330000"
+    },
+    {
+      "year": 2011,
+      "month": 12,
+      "SalesRows": 25111,
+      "Revenue": "638792.680000"
+    }
+  ],
+  "top_countries": [
+    {
+      "Country": "United Kingdom",
+      "SalesRows": 485123,
+      "Revenue": "9025222.084000"
+    },
+    {
+      "Country": "Netherlands",
+      "SalesRows": 2359,
+      "Revenue": "285446.340000"
+    },
+    {
+      "Country": "EIRE",
+      "SalesRows": 7890,
+      "Revenue": "283453.960000"
+    },
+    {
+      "Country": "Germany",
+      "SalesRows": 9040,
+      "Revenue": "228867.140000"
+    },
+    {
+      "Country": "France",
+      "SalesRows": 8407,
+      "Revenue": "209715.110000"
+    },
+    {
+      "Country": "Australia",
+      "SalesRows": 1182,
+      "Revenue": "138521.310000"
+    },
+    {
+      "Country": "Spain",
+      "SalesRows": 2484,
+      "Revenue": "61577.110000"
+    },
+    {
+      "Country": "Switzerland",
+      "SalesRows": 1966,
+      "Revenue": "57089.900000"
+    },
+    {
+      "Country": "Belgium",
+      "SalesRows": 2031,
+      "Revenue": "41196.340000"
+    },
+    {
+      "Country": "Sweden",
+      "SalesRows": 451,
+      "Revenue": "38378.330000"
+    }
+  ],
+  "top_products": [
+    {
+      "StockCode": "DOT",
+      "Units": 706,
+      "Revenue": "206248.770000"
+    },
+    {
+      "StockCode": "22423",
+      "Units": 13879,
+      "Revenue": "174484.740000"
+    },
+    {
+      "StockCode": "23843",
+      "Units": 80995,
+      "Revenue": "168469.600000"
+    },
+    {
+      "StockCode": "85123A",
+      "Units": 37660,
+      "Revenue": "104518.800000"
+    },
+    {
+      "StockCode": "47566",
+      "Units": 18295,
+      "Revenue": "99504.330000"
+    },
+    {
+      "StockCode": "85099B",
+      "Units": 48474,
+      "Revenue": "94340.050000"
+    },
+    {
+      "StockCode": "23166",
+      "Units": 78033,
+      "Revenue": "81700.920000"
+    },
+    {
+      "StockCode": "M",
+      "Units": 7224,
+      "Revenue": "78110.270000"
+    },
+    {
+      "StockCode": "POST",
+      "Units": 3150,
+      "Revenue": "78101.880000"
+    },
+    {
+      "StockCode": "23084",
+      "Units": 30788,
+      "Revenue": "66964.990000"
+    }
+  ],
+  "result": "PASS"
+}

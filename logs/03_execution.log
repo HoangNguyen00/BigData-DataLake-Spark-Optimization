@@ -1,0 +1,37 @@
+./.venv/Scripts/python.exe : Setting default log level to "WARN".
+At line:2 char:90
++ ... FFERED='1'; ./.venv/Scripts/python.exe src/03_spark_optimization.py * ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Setting default log level to "WARN".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+SPARK_APP_ID=app-20261202115529-0004
+SPARK_MASTER=spark://127.0.0.1:7077
+SPARK_WEB_UI=http://127.0.0.1:4040
+
+=== CACHE OPTIMIZATION ===
+{'experiment': 'CACHE OPTIMIZATION', 'method': 'no_cache', 'times_seconds': [0.7714448000042466, 0.5264988999988418, 0.5399004999926547, 0.5047287999914261, 0.5005311999993864], 'median_seconds': 0.5264988999988418, 'result_match': True}
+{'experiment': 'CACHE OPTIMIZATION', 'method': 'cache', 'times_seconds': [0.5750591999967583, 0.510830300001544, 0.48734930000500754, 0.4435051000036765, 0.4625557999970624], 'median_seconds': 0.48734930000500754, 'result_match': True}
+CACHE_MATERIALIZATION_SECONDS=[2.0046125999942888, 1.3155707999976585, 1.1557947999972384, 1.2292056000005687, 1.1420778000028804, 1.105217200005427]
+
+=== BROADCAST JOIN ===
+{'experiment': 'BROADCAST JOIN', 'method': 'sort_merge', 'times_seconds': [1.248458500005654, 1.217513900002814, 1.2618855000037001, 1.2951329999923473, 1.191917599993758], 'plan_marker': 'SortMergeJoin', 'result_match': True, 'output_partitions': 8, 'median_seconds': 1.248458500005654}
+{'experiment': 'BROADCAST JOIN', 'method': 'broadcast', 'times_seconds': [1.2260890000034124, 1.20540500000061, 1.305230500001926, 1.1472028999996837, 1.2294344999972964], 'plan_marker': 'BroadcastHashJoin', 'result_match': True, 'output_partitions': 8, 'median_seconds': 1.2260890000034124}
+
+=== ADAPTIVE QUERY EXECUTION ===
+{'experiment': 'ADAPTIVE QUERY EXECUTION', 'method': 'aqe_off', 'times_seconds': [3.4827978999965126, 3.836805099999765, 3.5225553999916883, 3.7050167999987025, 4.450975900006597], 'plan_marker': 'Exchange', 'result_match': True, 'output_partitions': 32, 'median_seconds': 3.7050167999987025}
+{'experiment': 'ADAPTIVE QUERY EXECUTION', 'method': 'aqe_on', 'times_seconds': [0.8338359000044875, 0.5567428000067594, 0.6065539999981411, 0.5112140999990515, 0.7054234000097495], 'plan_marker': 'AdaptiveSparkPlan', 'result_match': True, 'output_partitions': 1, 'median_seconds': 0.6065539999981411}
+AQE_COALESCED=True
+
+=== PERFORMANCE SUMMARY ===
+no_cache 0.5264988999988418
+cache 0.48734930000500754
+sort_merge 1.248458500005654
+broadcast 1.2260890000034124
+aqe_off 3.7050167999987025
+aqe_on 0.6065539999981411
+PRACTICE_03_RESULT=PASS
+SUCCESS: The process with PID 20340 (child process of PID 22192) has been terminated.
+SUCCESS: The process with PID 22192 (child process of PID 10688) has been terminated.
+SUCCESS: The process with PID 10688 (child process of PID 23684) has been terminated.

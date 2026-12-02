@@ -1,0 +1,21 @@
+C_Parquet_Snappy
+AdaptiveSparkPlan isFinalPlan=false
++- Sort [Country#2108 ASC NULLS FIRST], true, 0
+   +- Exchange rangepartitioning(Country#2108 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=2825]
+      +- HashAggregate(keys=[Country#2108], functions=[count(1), sum(Revenue#2109)], output=[Country#2108, SalesRows#2147L, Revenue#2149])
+         +- Exchange hashpartitioning(Country#2108, 8), ENSURE_REQUIREMENTS, [plan_id=2822]
+            +- HashAggregate(keys=[Country#2108], functions=[partial_count(1), partial_sum(Revenue#2109)], output=[Country#2108, count#2156L, sum#2157, isEmpty#2158])
+               +- Project [Country#2108, Revenue#2109]
+                  +- Filter (((isnotnull(year#2110) AND isnotnull(month#2111)) AND (year#2110 = 2011)) AND (month#2111 = 11))
+                     +- FileScan parquet [Country#2108,Revenue#2109,year#2110,month#2111] Batched: true, DataFilters: [isnotnull(year#2110), isnotnull(month#2111), (year#2110 = 2011), (month#2111 = 11)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/${PROJECT_ROOT}/data/benchmark_storage/C_..., PartitionFilters: [], PushedFilters: [IsNotNull(year), IsNotNull(month), EqualTo(year,2011), EqualTo(month,11)], ReadSchema: struct<Country:string,Revenue:decimal(28,6),year:int,month:int>
+
+
+D_Snappy_Partition
+AdaptiveSparkPlan isFinalPlan=false
++- Sort [Country#2166 ASC NULLS FIRST], true, 0
+   +- Exchange rangepartitioning(Country#2166 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=2847]
+      +- HashAggregate(keys=[Country#2166], functions=[count(1), sum(Revenue#2167)], output=[Country#2166, SalesRows#2205L, Revenue#2207])
+         +- Exchange hashpartitioning(Country#2166, 8), ENSURE_REQUIREMENTS, [plan_id=2844]
+            +- HashAggregate(keys=[Country#2166], functions=[partial_count(1), partial_sum(Revenue#2167)], output=[Country#2166, count#2214L, sum#2215, isEmpty#2216])
+               +- Project [Country#2166, Revenue#2167]
+                  +- FileScan parquet [Country#2166,Revenue#2167,year#2168,month#2169] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/${PROJECT_ROOT}/data/benchmark_storage/D_..., PartitionFilters: [isnotnull(year#2168), isnotnull(month#2169), (year#2168 = 2011), (month#2169 = 11)], PushedFilters: [], ReadSchema: struct<Country:string,Revenue:decimal(28,6)>

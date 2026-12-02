@@ -1,0 +1,6697 @@
+{
+
+  "jobs": [
+
+    {
+
+      "jobId": 13,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "description": "Reuse cached sales: product quantity and revenue ranking",
+
+      "submissionTime": "2026-12-02T05:13:35.029GMT",
+
+      "completionTime": "2026-12-02T05:13:35.312GMT",
+
+      "stageIds": [
+
+        21,
+
+        22,
+
+        23
+
+      ],
+
+      "jobGroup": "04-products",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 3,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 2,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 2,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 12,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "description": "Reuse cached sales: product quantity and revenue ranking",
+
+      "submissionTime": "2026-12-02T05:13:34.823GMT",
+
+      "completionTime": "2026-12-02T05:13:34.974GMT",
+
+      "stageIds": [
+
+        19,
+
+        20
+
+      ],
+
+      "jobGroup": "04-products",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 2,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 1,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 11,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "description": "Reuse cached sales: product quantity and revenue ranking",
+
+      "submissionTime": "2026-12-02T05:13:34.532GMT",
+
+      "completionTime": "2026-12-02T05:13:34.765GMT",
+
+      "stageIds": [
+
+        17,
+
+        18
+
+      ],
+
+      "jobGroup": "04-products",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 2,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 1,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 10,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "description": "Reuse cached sales: product quantity and revenue ranking",
+
+      "submissionTime": "2026-12-02T05:13:34.102GMT",
+
+      "completionTime": "2026-12-02T05:13:34.445GMT",
+
+      "stageIds": [
+
+        16
+
+      ],
+
+      "jobGroup": "04-products",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 0,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 9,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "submissionTime": "2026-12-02T05:13:33.829GMT",
+
+      "completionTime": "2026-12-02T05:13:33.960GMT",
+
+      "stageIds": [
+
+        15,
+
+        13,
+
+        14
+
+      ],
+
+      "jobGroup": "04-country",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 3,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 2,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 2,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 8,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "submissionTime": "2026-12-02T05:13:33.560GMT",
+
+      "completionTime": "2026-12-02T05:13:33.778GMT",
+
+      "stageIds": [
+
+        12,
+
+        11
+
+      ],
+
+      "jobGroup": "04-country",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 2,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 1,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 7,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "submissionTime": "2026-12-02T05:13:33.293GMT",
+
+      "completionTime": "2026-12-02T05:13:33.543GMT",
+
+      "stageIds": [
+
+        9,
+
+        10
+
+      ],
+
+      "jobGroup": "04-country",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 2,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 1,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 6,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "submissionTime": "2026-12-02T05:13:32.645GMT",
+
+      "completionTime": "2026-12-02T05:13:33.119GMT",
+
+      "stageIds": [
+
+        8
+
+      ],
+
+      "jobGroup": "04-country",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 0,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 5,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "submissionTime": "2026-12-02T05:13:32.160GMT",
+
+      "completionTime": "2026-12-02T05:13:32.380GMT",
+
+      "stageIds": [
+
+        6,
+
+        7
+
+      ],
+
+      "jobGroup": "04-country",
+
+      "jobTags": [
+
+        "broadcast exchange (runId 30b75867-2949-4ae8-a394-38b30f7ec011)"
+
+      ],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 3,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 2,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 1,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 4,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "submissionTime": "2026-12-02T05:13:31.570GMT",
+
+      "completionTime": "2026-12-02T05:13:32.078GMT",
+
+      "stageIds": [
+
+        5
+
+      ],
+
+      "jobGroup": "04-country",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 2,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 2,
+
+      "numSkippedTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 2,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 0,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 3,
+
+      "name": "count at NativeMethodAccessorImpl.java:0",
+
+      "description": "Materialize November 2011 positive sales",
+
+      "submissionTime": "2026-12-02T05:13:30.915GMT",
+
+      "completionTime": "2026-12-02T05:13:31.168GMT",
+
+      "stageIds": [
+
+        3,
+
+        4
+
+      ],
+
+      "jobGroup": "04-cache",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 2,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 1,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 2,
+
+      "name": "count at NativeMethodAccessorImpl.java:0",
+
+      "description": "Materialize November 2011 positive sales",
+
+      "submissionTime": "2026-12-02T05:13:30.631GMT",
+
+      "completionTime": "2026-12-02T05:13:30.874GMT",
+
+      "stageIds": [
+
+        2
+
+      ],
+
+      "jobGroup": "04-cache",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 0,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 1,
+
+      "name": "count at NativeMethodAccessorImpl.java:0",
+
+      "description": "Materialize November 2011 positive sales",
+
+      "submissionTime": "2026-12-02T05:13:28.967GMT",
+
+      "completionTime": "2026-12-02T05:13:30.559GMT",
+
+      "stageIds": [
+
+        1
+
+      ],
+
+      "jobGroup": "04-cache",
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 0,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    },
+
+    {
+
+      "jobId": 0,
+
+      "name": "parquet at NativeMethodAccessorImpl.java:0",
+
+      "submissionTime": "2026-12-02T05:13:25.225GMT",
+
+      "completionTime": "2026-12-02T05:13:27.330GMT",
+
+      "stageIds": [
+
+        0
+
+      ],
+
+      "jobTags": [],
+
+      "status": "SUCCEEDED",
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompletedTasks": 1,
+
+      "numSkippedTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "numActiveStages": 0,
+
+      "numCompletedStages": 1,
+
+      "numSkippedStages": 0,
+
+      "numFailedStages": 0,
+
+      "killedTasksSummary": {}
+
+    }
+
+  ],
+
+  "stages": [
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 23,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:35.030GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:35.051GMT",
+
+      "completionTime": "2026-12-02T05:13:35.312GMT",
+
+      "executorDeserializeTime": 65,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 169,
+
+      "executorCpuTime": 62500000,
+
+      "resultSize": 60976,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 8519664,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 1,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 57167,
+
+      "shuffleReadBytes": 57167,
+
+      "shuffleReadRecords": 2939,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "description": "Reuse cached sales: product quantity and revenue ranking",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        49,
+
+        47,
+
+        48
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "SKIPPED",
+
+      "stageId": 22,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 0,
+
+      "executorDeserializeTime": 0,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 0,
+
+      "executorCpuTime": 0,
+
+      "resultSize": 0,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        46,
+
+        42,
+
+        41
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "SKIPPED",
+
+      "stageId": 21,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 0,
+
+      "executorDeserializeTime": 0,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 0,
+
+      "executorCpuTime": 0,
+
+      "resultSize": 0,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        40,
+
+        6,
+
+        39,
+
+        3,
+
+        4,
+
+        36,
+
+        2,
+
+        5,
+
+        37,
+
+        38
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 20,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:34.824GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:34.841GMT",
+
+      "completionTime": "2026-12-02T05:13:34.974GMT",
+
+      "executorDeserializeTime": 59,
+
+      "executorDeserializeCpuTime": 15625000,
+
+      "executorRunTime": 61,
+
+      "executorCpuTime": 31250000,
+
+      "resultSize": 5476,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 8650736,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 1,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 63633,
+
+      "shuffleReadBytes": 63633,
+
+      "shuffleReadRecords": 2939,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 57167,
+
+      "shuffleWriteTime": 18837300,
+
+      "shuffleWriteRecords": 2939,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "description": "Reuse cached sales: product quantity and revenue ranking",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        46,
+
+        42,
+
+        41
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "SKIPPED",
+
+      "stageId": 19,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 0,
+
+      "executorDeserializeTime": 0,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 0,
+
+      "executorCpuTime": 0,
+
+      "resultSize": 0,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        40,
+
+        6,
+
+        39,
+
+        3,
+
+        4,
+
+        36,
+
+        2,
+
+        5,
+
+        37,
+
+        38
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 18,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:34.537GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:34.557GMT",
+
+      "completionTime": "2026-12-02T05:13:34.763GMT",
+
+      "executorDeserializeTime": 39,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 139,
+
+      "executorCpuTime": 46875000,
+
+      "resultSize": 123618,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 5,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 8650736,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 1,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 63633,
+
+      "shuffleReadBytes": 63633,
+
+      "shuffleReadRecords": 2939,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "description": "Reuse cached sales: product quantity and revenue ranking",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        45,
+
+        44,
+
+        42,
+
+        41,
+
+        43
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "SKIPPED",
+
+      "stageId": 17,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 0,
+
+      "executorDeserializeTime": 0,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 0,
+
+      "executorCpuTime": 0,
+
+      "resultSize": 0,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        40,
+
+        6,
+
+        39,
+
+        3,
+
+        4,
+
+        36,
+
+        2,
+
+        5,
+
+        37,
+
+        38
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 16,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:34.104GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:34.167GMT",
+
+      "completionTime": "2026-12-02T05:13:34.444GMT",
+
+      "executorDeserializeTime": 33,
+
+      "executorDeserializeCpuTime": 15625000,
+
+      "executorRunTime": 229,
+
+      "executorCpuTime": 171875000,
+
+      "resultSize": 2780,
+
+      "jvmGcTime": 2,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 8650736,
+
+      "inputBytes": 2610448,
+
+      "inputRecords": 9,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 63633,
+
+      "shuffleWriteTime": 20907900,
+
+      "shuffleWriteRecords": 2939,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:21",
+
+      "description": "Reuse cached sales: product quantity and revenue ranking",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        40,
+
+        6,
+
+        39,
+
+        3,
+
+        4,
+
+        36,
+
+        2,
+
+        5,
+
+        37,
+
+        38
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 15,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:33.829GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:33.839GMT",
+
+      "completionTime": "2026-12-02T05:13:33.960GMT",
+
+      "executorDeserializeTime": 38,
+
+      "executorDeserializeCpuTime": 31250000,
+
+      "executorRunTime": 73,
+
+      "executorCpuTime": 62500000,
+
+      "resultSize": 10583,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 8454128,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 1,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 1200,
+
+      "shuffleReadBytes": 1200,
+
+      "shuffleReadRecords": 23,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        35,
+
+        33,
+
+        34
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "SKIPPED",
+
+      "stageId": 14,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 0,
+
+      "executorDeserializeTime": 0,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 0,
+
+      "executorCpuTime": 0,
+
+      "resultSize": 0,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        32,
+
+        28,
+
+        27
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "SKIPPED",
+
+      "stageId": 13,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 0,
+
+      "executorDeserializeTime": 0,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 0,
+
+      "executorCpuTime": 0,
+
+      "resultSize": 0,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        26,
+
+        6,
+
+        25,
+
+        3,
+
+        24,
+
+        4,
+
+        23,
+
+        2,
+
+        22,
+
+        5
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 12,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:33.566GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:33.637GMT",
+
+      "completionTime": "2026-12-02T05:13:33.775GMT",
+
+      "executorDeserializeTime": 67,
+
+      "executorDeserializeCpuTime": 46875000,
+
+      "executorRunTime": 55,
+
+      "executorCpuTime": 31250000,
+
+      "resultSize": 8627,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 8650736,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 1,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 1187,
+
+      "shuffleReadBytes": 1187,
+
+      "shuffleReadRecords": 23,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 1200,
+
+      "shuffleWriteTime": 27554100,
+
+      "shuffleWriteRecords": 23,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        32,
+
+        28,
+
+        27
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "SKIPPED",
+
+      "stageId": 11,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 0,
+
+      "executorDeserializeTime": 0,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 0,
+
+      "executorCpuTime": 0,
+
+      "resultSize": 0,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        26,
+
+        6,
+
+        25,
+
+        3,
+
+        24,
+
+        4,
+
+        23,
+
+        2,
+
+        22,
+
+        5
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 10,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:33.296GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:33.343GMT",
+
+      "completionTime": "2026-12-02T05:13:33.542GMT",
+
+      "executorDeserializeTime": 59,
+
+      "executorDeserializeCpuTime": 31250000,
+
+      "executorRunTime": 111,
+
+      "executorCpuTime": 62500000,
+
+      "resultSize": 9769,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 1,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 8650736,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 1,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 1187,
+
+      "shuffleReadBytes": 1187,
+
+      "shuffleReadRecords": 23,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        31,
+
+        30,
+
+        29,
+
+        28,
+
+        27
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "SKIPPED",
+
+      "stageId": 9,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 0,
+
+      "executorDeserializeTime": 0,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 0,
+
+      "executorCpuTime": 0,
+
+      "resultSize": 0,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        26,
+
+        6,
+
+        25,
+
+        3,
+
+        24,
+
+        4,
+
+        23,
+
+        2,
+
+        22,
+
+        5
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 8,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:32.646GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:32.657GMT",
+
+      "completionTime": "2026-12-02T05:13:33.117GMT",
+
+      "executorDeserializeTime": 121,
+
+      "executorDeserializeCpuTime": 93750000,
+
+      "executorRunTime": 324,
+
+      "executorCpuTime": 250000000,
+
+      "resultSize": 6358,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 17041376,
+
+      "inputBytes": 2610448,
+
+      "inputRecords": 9,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 1187,
+
+      "shuffleWriteTime": 25008900,
+
+      "shuffleWriteRecords": 23,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        26,
+
+        6,
+
+        25,
+
+        3,
+
+        24,
+
+        4,
+
+        23,
+
+        2,
+
+        22,
+
+        5
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 7,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:32.162GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:32.176GMT",
+
+      "completionTime": "2026-12-02T05:13:32.379GMT",
+
+      "executorDeserializeTime": 95,
+
+      "executorDeserializeCpuTime": 62500000,
+
+      "executorRunTime": 90,
+
+      "executorCpuTime": 62500000,
+
+      "resultSize": 6460,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 262144,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 2,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 2112,
+
+      "shuffleReadBytes": 2112,
+
+      "shuffleReadRecords": 70,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "details": "org.apache.spark.sql.execution.SQLExecution$.$anonfun$withThreadLocalCaptured$1(SQLExecution.scala:219)\njava.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)\njava.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)\njava.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        21,
+
+        20,
+
+        19
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "SKIPPED",
+
+      "stageId": 6,
+
+      "attemptId": 0,
+
+      "numTasks": 2,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 0,
+
+      "executorDeserializeTime": 0,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 0,
+
+      "executorCpuTime": 0,
+
+      "resultSize": 0,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        18,
+
+        16,
+
+        15,
+
+        17
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 5,
+
+      "attemptId": 0,
+
+      "numTasks": 2,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 2,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 2,
+
+      "submissionTime": "2026-12-02T05:13:31.572GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:31.583GMT",
+
+      "completionTime": "2026-12-02T05:13:32.077GMT",
+
+      "executorDeserializeTime": 155,
+
+      "executorDeserializeCpuTime": 93750000,
+
+      "executorRunTime": 777,
+
+      "executorCpuTime": 500000000,
+
+      "resultSize": 6045,
+
+      "jvmGcTime": 36,
+
+      "resultSerializationTime": 2,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 524288,
+
+      "inputBytes": 1032359,
+
+      "inputRecords": 530104,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 2112,
+
+      "shuffleWriteTime": 40808800,
+
+      "shuffleWriteRecords": 70,
+
+      "name": "collect at ${PROJECT_ROOT}\\src\\04_performance_monitoring.py:19",
+
+      "description": "Revenue by country with broadcast country dimension",
+
+      "details": "org.apache.spark.sql.Dataset.collectToPython(Dataset.scala:4146)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        18,
+
+        16,
+
+        15,
+
+        17
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 4,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:30.920GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:30.929GMT",
+
+      "completionTime": "2026-12-02T05:13:31.167GMT",
+
+      "executorDeserializeTime": 24,
+
+      "executorDeserializeCpuTime": 31250000,
+
+      "executorRunTime": 181,
+
+      "executorCpuTime": 125000000,
+
+      "resultSize": 4038,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 2,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 1,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 59,
+
+      "shuffleReadBytes": 59,
+
+      "shuffleReadRecords": 1,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "count at NativeMethodAccessorImpl.java:0",
+
+      "description": "Materialize November 2011 positive sales",
+
+      "details": "org.apache.spark.sql.Dataset.count(Dataset.scala:3615)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        14,
+
+        12,
+
+        13
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "SKIPPED",
+
+      "stageId": 3,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 0,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 0,
+
+      "executorDeserializeTime": 0,
+
+      "executorDeserializeCpuTime": 0,
+
+      "executorRunTime": 0,
+
+      "executorCpuTime": 0,
+
+      "resultSize": 0,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "count at NativeMethodAccessorImpl.java:0",
+
+      "details": "org.apache.spark.sql.Dataset.count(Dataset.scala:3615)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        11,
+
+        6,
+
+        8,
+
+        4,
+
+        3,
+
+        9,
+
+        2,
+
+        5,
+
+        7,
+
+        10
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 2,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:30.636GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:30.658GMT",
+
+      "completionTime": "2026-12-02T05:13:30.870GMT",
+
+      "executorDeserializeTime": 56,
+
+      "executorDeserializeCpuTime": 31250000,
+
+      "executorRunTime": 137,
+
+      "executorCpuTime": 109375000,
+
+      "resultSize": 2412,
+
+      "jvmGcTime": 0,
+
+      "resultSerializationTime": 2,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 2610448,
+
+      "inputRecords": 9,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 59,
+
+      "shuffleWriteTime": 11856500,
+
+      "shuffleWriteRecords": 1,
+
+      "name": "count at NativeMethodAccessorImpl.java:0",
+
+      "description": "Materialize November 2011 positive sales",
+
+      "details": "org.apache.spark.sql.Dataset.count(Dataset.scala:3615)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        11,
+
+        6,
+
+        8,
+
+        4,
+
+        3,
+
+        9,
+
+        2,
+
+        5,
+
+        7,
+
+        10
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 1,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:28.972GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:29.012GMT",
+
+      "completionTime": "2026-12-02T05:13:30.559GMT",
+
+      "executorDeserializeTime": 183,
+
+      "executorDeserializeCpuTime": 156250000,
+
+      "executorRunTime": 1346,
+
+      "executorCpuTime": 1093750000,
+
+      "resultSize": 1653,
+
+      "jvmGcTime": 32,
+
+      "resultSerializationTime": 0,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 811872,
+
+      "inputRecords": 83369,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "count at NativeMethodAccessorImpl.java:0",
+
+      "description": "Materialize November 2011 positive sales",
+
+      "details": "org.apache.spark.sql.Dataset.count(Dataset.scala:3615)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        6,
+
+        3,
+
+        4,
+
+        2,
+
+        5
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    },
+
+    {
+
+      "status": "COMPLETE",
+
+      "stageId": 0,
+
+      "attemptId": 0,
+
+      "numTasks": 1,
+
+      "numActiveTasks": 0,
+
+      "numCompleteTasks": 1,
+
+      "numFailedTasks": 0,
+
+      "numKilledTasks": 0,
+
+      "numCompletedIndices": 1,
+
+      "submissionTime": "2026-12-02T05:13:25.244GMT",
+
+      "firstTaskLaunchedTime": "2026-12-02T05:13:26.184GMT",
+
+      "completionTime": "2026-12-02T05:13:27.326GMT",
+
+      "executorDeserializeTime": 606,
+
+      "executorDeserializeCpuTime": 390625000,
+
+      "executorRunTime": 443,
+
+      "executorCpuTime": 171875000,
+
+      "resultSize": 2226,
+
+      "jvmGcTime": 13,
+
+      "resultSerializationTime": 5,
+
+      "memoryBytesSpilled": 0,
+
+      "diskBytesSpilled": 0,
+
+      "peakExecutionMemory": 0,
+
+      "inputBytes": 0,
+
+      "inputRecords": 0,
+
+      "outputBytes": 0,
+
+      "outputRecords": 0,
+
+      "shuffleRemoteBlocksFetched": 0,
+
+      "shuffleLocalBlocksFetched": 0,
+
+      "shuffleFetchWaitTime": 0,
+
+      "shuffleRemoteBytesRead": 0,
+
+      "shuffleRemoteBytesReadToDisk": 0,
+
+      "shuffleLocalBytesRead": 0,
+
+      "shuffleReadBytes": 0,
+
+      "shuffleReadRecords": 0,
+
+      "shuffleCorruptMergedBlockChunks": 0,
+
+      "shuffleMergedFetchFallbackCount": 0,
+
+      "shuffleMergedRemoteBlocksFetched": 0,
+
+      "shuffleMergedLocalBlocksFetched": 0,
+
+      "shuffleMergedRemoteChunksFetched": 0,
+
+      "shuffleMergedLocalChunksFetched": 0,
+
+      "shuffleMergedRemoteBytesRead": 0,
+
+      "shuffleMergedLocalBytesRead": 0,
+
+      "shuffleRemoteReqsDuration": 0,
+
+      "shuffleMergedRemoteReqsDuration": 0,
+
+      "shuffleWriteBytes": 0,
+
+      "shuffleWriteTime": 0,
+
+      "shuffleWriteRecords": 0,
+
+      "name": "parquet at NativeMethodAccessorImpl.java:0",
+
+      "details": "org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:563)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\njava.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\njava.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\njava.base/java.lang.reflect.Method.invoke(Method.java:569)\npy4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\npy4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\npy4j.Gateway.invoke(Gateway.java:282)\npy4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\npy4j.commands.CallCommand.execute(CallCommand.java:79)\npy4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\npy4j.ClientServerConnection.run(ClientServerConnection.java:106)\njava.base/java.lang.Thread.run(Thread.java:840)",
+
+      "schedulingPool": "default",
+
+      "rddIds": [
+
+        1,
+
+        0
+
+      ],
+
+      "accumulatorUpdates": [],
+
+      "killedTasksSummary": {},
+
+      "resourceProfileId": 0,
+
+      "peakExecutorMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "isShufflePushEnabled": false,
+
+      "shuffleMergersCount": 0
+
+    }
+
+  ],
+
+  "executors": [
+
+    {
+
+      "id": "driver",
+
+      "hostPort": "127.0.0.1:61013",
+
+      "isActive": true,
+
+      "rddBlocks": 0,
+
+      "memoryUsed": 726870,
+
+      "diskUsed": 0,
+
+      "totalCores": 0,
+
+      "maxTasks": 0,
+
+      "activeTasks": 0,
+
+      "failedTasks": 0,
+
+      "completedTasks": 0,
+
+      "totalTasks": 0,
+
+      "totalDuration": 15098,
+
+      "totalGCTime": 100,
+
+      "totalInputBytes": 0,
+
+      "totalShuffleRead": 0,
+
+      "totalShuffleWrite": 0,
+
+      "isBlacklisted": false,
+
+      "maxMemory": 455501414,
+
+      "addTime": "2026-12-02T05:13:22.967GMT",
+
+      "executorLogs": {},
+
+      "memoryMetrics": {
+
+        "usedOnHeapStorageMemory": 726870,
+
+        "usedOffHeapStorageMemory": 0,
+
+        "totalOnHeapStorageMemory": 455501414,
+
+        "totalOffHeapStorageMemory": 0
+
+      },
+
+      "blacklistedInStages": [],
+
+      "peakMemoryMetrics": {
+
+        "JVMHeapMemory": 83043192,
+
+        "JVMOffHeapMemory": 154375696,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 576451,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 576451,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 17035417,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 35,
+
+        "MinorGCTime": 100,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 100
+
+      },
+
+      "attributes": {},
+
+      "resources": {},
+
+      "resourceProfileId": 0,
+
+      "isExcluded": false,
+
+      "excludedInStages": []
+
+    },
+
+    {
+
+      "id": "0",
+
+      "hostPort": "127.0.0.1:61025",
+
+      "isActive": true,
+
+      "rddBlocks": 1,
+
+      "memoryUsed": 3337318,
+
+      "diskUsed": 0,
+
+      "totalCores": 2,
+
+      "maxTasks": 2,
+
+      "activeTasks": 0,
+
+      "failedTasks": 0,
+
+      "completedTasks": 15,
+
+      "totalTasks": 15,
+
+      "totalDuration": 6077,
+
+      "totalGCTime": 83,
+
+      "totalInputBytes": 9675575,
+
+      "totalShuffleRead": 190178,
+
+      "totalShuffleWrite": 125358,
+
+      "isBlacklisted": false,
+
+      "maxMemory": 455501414,
+
+      "addTime": "2026-12-02T05:13:26.040GMT",
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "memoryMetrics": {
+
+        "usedOnHeapStorageMemory": 3337318,
+
+        "usedOffHeapStorageMemory": 0,
+
+        "totalOnHeapStorageMemory": 455501414,
+
+        "totalOffHeapStorageMemory": 0
+
+      },
+
+      "blacklistedInStages": [],
+
+      "peakMemoryMetrics": {
+
+        "JVMHeapMemory": 0,
+
+        "JVMOffHeapMemory": 0,
+
+        "OnHeapExecutionMemory": 0,
+
+        "OffHeapExecutionMemory": 0,
+
+        "OnHeapStorageMemory": 0,
+
+        "OffHeapStorageMemory": 0,
+
+        "OnHeapUnifiedMemory": 0,
+
+        "OffHeapUnifiedMemory": 0,
+
+        "DirectPoolMemory": 0,
+
+        "MappedPoolMemory": 0,
+
+        "ProcessTreeJVMVMemory": 0,
+
+        "ProcessTreeJVMRSSMemory": 0,
+
+        "ProcessTreePythonVMemory": 0,
+
+        "ProcessTreePythonRSSMemory": 0,
+
+        "ProcessTreeOtherVMemory": 0,
+
+        "ProcessTreeOtherRSSMemory": 0,
+
+        "MinorGCCount": 0,
+
+        "MinorGCTime": 0,
+
+        "MajorGCCount": 0,
+
+        "MajorGCTime": 0,
+
+        "TotalGCTime": 0
+
+      },
+
+      "attributes": {},
+
+      "resources": {},
+
+      "resourceProfileId": 0,
+
+      "isExcluded": false,
+
+      "excludedInStages": []
+
+    }
+
+  ],
+
+  "selected_tasks": [
+
+    {
+
+      "taskId": 14,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:35.051GMT",
+
+      "duration": 259,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "NODE_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 65,
+
+        "executorDeserializeCpuTime": 0,
+
+        "executorRunTime": 169,
+
+        "executorCpuTime": 62500000,
+
+        "resultSize": 60976,
+
+        "jvmGcTime": 0,
+
+        "resultSerializationTime": 0,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 8519664,
+
+        "inputMetrics": {
+
+          "bytesRead": 0,
+
+          "recordsRead": 0
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 1,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 57167,
+
+          "recordsRead": 2939,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 0,
+
+          "writeTime": 0,
+
+          "recordsWritten": 0
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 25,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 13,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:34.841GMT",
+
+      "duration": 132,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "NODE_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 59,
+
+        "executorDeserializeCpuTime": 15625000,
+
+        "executorRunTime": 61,
+
+        "executorCpuTime": 31250000,
+
+        "resultSize": 5476,
+
+        "jvmGcTime": 0,
+
+        "resultSerializationTime": 0,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 8650736,
+
+        "inputMetrics": {
+
+          "bytesRead": 0,
+
+          "recordsRead": 0
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 1,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 63633,
+
+          "recordsRead": 2939,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 57167,
+
+          "writeTime": 18837300,
+
+          "recordsWritten": 2939
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 12,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 12,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:34.557GMT",
+
+      "duration": 206,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "NODE_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 39,
+
+        "executorDeserializeCpuTime": 0,
+
+        "executorRunTime": 139,
+
+        "executorCpuTime": 46875000,
+
+        "resultSize": 123618,
+
+        "jvmGcTime": 0,
+
+        "resultSerializationTime": 5,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 8650736,
+
+        "inputMetrics": {
+
+          "bytesRead": 0,
+
+          "recordsRead": 0
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 1,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 63633,
+
+          "recordsRead": 2939,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 0,
+
+          "writeTime": 0,
+
+          "recordsWritten": 0
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 23,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 11,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:34.167GMT",
+
+      "duration": 277,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "PROCESS_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 33,
+
+        "executorDeserializeCpuTime": 15625000,
+
+        "executorRunTime": 229,
+
+        "executorCpuTime": 171875000,
+
+        "resultSize": 2780,
+
+        "jvmGcTime": 2,
+
+        "resultSerializationTime": 0,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 8650736,
+
+        "inputMetrics": {
+
+          "bytesRead": 2610448,
+
+          "recordsRead": 9
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 0,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 0,
+
+          "recordsRead": 0,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 63633,
+
+          "writeTime": 20907900,
+
+          "recordsWritten": 2939
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 15,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 10,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:33.839GMT",
+
+      "duration": 120,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "NODE_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 38,
+
+        "executorDeserializeCpuTime": 31250000,
+
+        "executorRunTime": 73,
+
+        "executorCpuTime": 62500000,
+
+        "resultSize": 10583,
+
+        "jvmGcTime": 0,
+
+        "resultSerializationTime": 0,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 8454128,
+
+        "inputMetrics": {
+
+          "bytesRead": 0,
+
+          "recordsRead": 0
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 1,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 1200,
+
+          "recordsRead": 23,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 0,
+
+          "writeTime": 0,
+
+          "recordsWritten": 0
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 9,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 9,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:33.637GMT",
+
+      "duration": 136,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "NODE_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 67,
+
+        "executorDeserializeCpuTime": 46875000,
+
+        "executorRunTime": 55,
+
+        "executorCpuTime": 31250000,
+
+        "resultSize": 8627,
+
+        "jvmGcTime": 0,
+
+        "resultSerializationTime": 0,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 8650736,
+
+        "inputMetrics": {
+
+          "bytesRead": 0,
+
+          "recordsRead": 0
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 1,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 1187,
+
+          "recordsRead": 23,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 1200,
+
+          "writeTime": 27554100,
+
+          "recordsWritten": 23
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 14,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 8,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:33.343GMT",
+
+      "duration": 197,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "NODE_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 59,
+
+        "executorDeserializeCpuTime": 31250000,
+
+        "executorRunTime": 111,
+
+        "executorCpuTime": 62500000,
+
+        "resultSize": 9769,
+
+        "jvmGcTime": 0,
+
+        "resultSerializationTime": 1,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 8650736,
+
+        "inputMetrics": {
+
+          "bytesRead": 0,
+
+          "recordsRead": 0
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 1,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 1187,
+
+          "recordsRead": 23,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 0,
+
+          "writeTime": 0,
+
+          "recordsWritten": 0
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 26,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 7,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:32.657GMT",
+
+      "duration": 459,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "PROCESS_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 121,
+
+        "executorDeserializeCpuTime": 93750000,
+
+        "executorRunTime": 324,
+
+        "executorCpuTime": 250000000,
+
+        "resultSize": 6358,
+
+        "jvmGcTime": 0,
+
+        "resultSerializationTime": 0,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 17041376,
+
+        "inputMetrics": {
+
+          "bytesRead": 2610448,
+
+          "recordsRead": 9
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 0,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 0,
+
+          "recordsRead": 0,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 1187,
+
+          "writeTime": 25008900,
+
+          "recordsWritten": 23
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 14,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 6,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:32.176GMT",
+
+      "duration": 202,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "NODE_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 95,
+
+        "executorDeserializeCpuTime": 62500000,
+
+        "executorRunTime": 90,
+
+        "executorCpuTime": 62500000,
+
+        "resultSize": 6460,
+
+        "jvmGcTime": 0,
+
+        "resultSerializationTime": 0,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 262144,
+
+        "inputMetrics": {
+
+          "bytesRead": 0,
+
+          "recordsRead": 0
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 2,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 2112,
+
+          "recordsRead": 70,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 0,
+
+          "writeTime": 0,
+
+          "recordsWritten": 0
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 17,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 4,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:31.583GMT",
+
+      "duration": 493,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "PROCESS_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 80,
+
+        "executorDeserializeCpuTime": 78125000,
+
+        "executorRunTime": 402,
+
+        "executorCpuTime": 296875000,
+
+        "resultSize": 3001,
+
+        "jvmGcTime": 18,
+
+        "resultSerializationTime": 0,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 262144,
+
+        "inputMetrics": {
+
+          "bytesRead": 566112,
+
+          "recordsRead": 344200
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 0,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 0,
+
+          "recordsRead": 0,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 1050,
+
+          "writeTime": 22019100,
+
+          "recordsWritten": 35
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 11,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 5,
+
+      "index": 1,
+
+      "attempt": 0,
+
+      "partitionId": 1,
+
+      "launchTime": "2026-12-02T05:13:31.583GMT",
+
+      "duration": 470,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "PROCESS_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 75,
+
+        "executorDeserializeCpuTime": 15625000,
+
+        "executorRunTime": 375,
+
+        "executorCpuTime": 203125000,
+
+        "resultSize": 3044,
+
+        "jvmGcTime": 18,
+
+        "resultSerializationTime": 2,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 262144,
+
+        "inputMetrics": {
+
+          "bytesRead": 466247,
+
+          "recordsRead": 185904
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 0,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 0,
+
+          "recordsRead": 0,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 1062,
+
+          "writeTime": 18789700,
+
+          "recordsWritten": 35
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 18,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 3,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:30.929GMT",
+
+      "duration": 234,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "NODE_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 24,
+
+        "executorDeserializeCpuTime": 31250000,
+
+        "executorRunTime": 181,
+
+        "executorCpuTime": 125000000,
+
+        "resultSize": 4038,
+
+        "jvmGcTime": 0,
+
+        "resultSerializationTime": 2,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 0,
+
+        "inputMetrics": {
+
+          "bytesRead": 0,
+
+          "recordsRead": 0
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 1,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 59,
+
+          "recordsRead": 1,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 0,
+
+          "writeTime": 0,
+
+          "recordsWritten": 0
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 27,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 2,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:30.658GMT",
+
+      "duration": 210,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "PROCESS_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 56,
+
+        "executorDeserializeCpuTime": 31250000,
+
+        "executorRunTime": 137,
+
+        "executorCpuTime": 109375000,
+
+        "resultSize": 2412,
+
+        "jvmGcTime": 0,
+
+        "resultSerializationTime": 2,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 0,
+
+        "inputMetrics": {
+
+          "bytesRead": 2610448,
+
+          "recordsRead": 9
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 0,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 0,
+
+          "recordsRead": 0,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 59,
+
+          "writeTime": 11856500,
+
+          "recordsWritten": 1
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 15,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 1,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:29.012GMT",
+
+      "duration": 1546,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "PROCESS_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 183,
+
+        "executorDeserializeCpuTime": 156250000,
+
+        "executorRunTime": 1346,
+
+        "executorCpuTime": 1093750000,
+
+        "resultSize": 1653,
+
+        "jvmGcTime": 32,
+
+        "resultSerializationTime": 0,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 0,
+
+        "inputMetrics": {
+
+          "bytesRead": 811872,
+
+          "recordsRead": 83369
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 0,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 0,
+
+          "recordsRead": 0,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 0,
+
+          "writeTime": 0,
+
+          "recordsWritten": 0
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 17,
+
+      "gettingResultTime": 0
+
+    },
+
+    {
+
+      "taskId": 0,
+
+      "index": 0,
+
+      "attempt": 0,
+
+      "partitionId": 0,
+
+      "launchTime": "2026-12-02T05:13:26.184GMT",
+
+      "duration": 1136,
+
+      "executorId": "0",
+
+      "host": "127.0.0.1",
+
+      "status": "SUCCESS",
+
+      "taskLocality": "PROCESS_LOCAL",
+
+      "speculative": false,
+
+      "accumulatorUpdates": [],
+
+      "taskMetrics": {
+
+        "executorDeserializeTime": 606,
+
+        "executorDeserializeCpuTime": 390625000,
+
+        "executorRunTime": 443,
+
+        "executorCpuTime": 171875000,
+
+        "resultSize": 2226,
+
+        "jvmGcTime": 13,
+
+        "resultSerializationTime": 5,
+
+        "memoryBytesSpilled": 0,
+
+        "diskBytesSpilled": 0,
+
+        "peakExecutionMemory": 0,
+
+        "inputMetrics": {
+
+          "bytesRead": 0,
+
+          "recordsRead": 0
+
+        },
+
+        "outputMetrics": {
+
+          "bytesWritten": 0,
+
+          "recordsWritten": 0
+
+        },
+
+        "shuffleReadMetrics": {
+
+          "remoteBlocksFetched": 0,
+
+          "localBlocksFetched": 0,
+
+          "fetchWaitTime": 0,
+
+          "remoteBytesRead": 0,
+
+          "remoteBytesReadToDisk": 0,
+
+          "localBytesRead": 0,
+
+          "recordsRead": 0,
+
+          "remoteReqsDuration": 0,
+
+          "shufflePushReadMetrics": {
+
+            "corruptMergedBlockChunks": 0,
+
+            "mergedFetchFallbackCount": 0,
+
+            "remoteMergedBlocksFetched": 0,
+
+            "localMergedBlocksFetched": 0,
+
+            "remoteMergedChunksFetched": 0,
+
+            "localMergedChunksFetched": 0,
+
+            "remoteMergedBytesRead": 0,
+
+            "localMergedBytesRead": 0,
+
+            "remoteMergedReqsDuration": 0
+
+          }
+
+        },
+
+        "shuffleWriteMetrics": {
+
+          "bytesWritten": 0,
+
+          "writeTime": 0,
+
+          "recordsWritten": 0
+
+        }
+
+      },
+
+      "executorLogs": {
+
+        "stdout": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stdout",
+
+        "stderr": "http://127.0.0.1:8081/logPage/?appId=app-20261202121322-0011&executorId=0&logType=stderr"
+
+      },
+
+      "schedulerDelay": 82,
+
+      "gettingResultTime": 0
+
+    }
+
+  ]
+
+}
