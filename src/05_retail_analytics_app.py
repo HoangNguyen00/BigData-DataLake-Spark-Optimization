@@ -1,14 +1,19 @@
 """CLI positive-sales analytics; exact reconciliation with existing Gold."""
 import argparse
+import time
+import uuid
 from decimal import Decimal
 from practice_common import *
 
 def main():
     p=argparse.ArgumentParser(); p.add_argument('--year',type=int); p.add_argument('--month',type=int)
-    p.add_argument('--country'); p.add_argument('--output-dir',default='results'); a=p.parse_args()
+    p.add_argument('--country'); p.add_argument('--output-dir'); a=p.parse_args()
     if a.month is not None and not 1<=a.month<=12: p.error('month must be 1..12')
-    out=(ROOT/a.output_dir).resolve()
+    filtered = any(value is not None for value in (a.year,a.month,a.country))
+    default_dir = 'results/filtered/'+time.strftime('%Y%m%d_%H%M%S')+'_'+uuid.uuid4().hex[:12] if filtered else 'results'
+    out=(ROOT/(a.output_dir if a.output_dir is not None else default_dir)).resolve()
     if not out.is_relative_to(OUT.resolve()): p.error('output-dir must be within results')
+    print('OUTPUT_DIRECTORY='+str(out),flush=True)
     s=session('DataLake-Bai05-Retail-Analytics'); d=None
     try:
         base=s.read.parquet(SILVER.as_uri()); ref=signature(base)
@@ -37,7 +42,7 @@ def main():
         for name,frame,key in zip(names,frames,keys):
             rows=collect(frame.orderBy(*key) if name=='monthly_sales' else frame.orderBy(F.desc('Revenue'),*key))
             assert sum((r['Revenue'] for r in rows),Decimal(0))==k['positive_sales_revenue_gbp']
-            output.append(rows); save_csv(out/('05_'+name+'.csv'),rows)
+            output.append(rows); save_csv(out/('05_'+name+'.csv'),rows,fieldnames=frame.columns)
         # Independent filtered aggregate from uncached source validates exact filter scope.
         scoped=base
         for key,value in [('year',a.year),('month',a.month),('Country',a.country)]:

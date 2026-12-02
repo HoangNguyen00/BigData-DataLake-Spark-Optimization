@@ -29,11 +29,12 @@ def save_json(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, indent=2, ensure_ascii=False, default=str), encoding='utf-8')
 
-def save_csv(path, rows):
+def save_csv(path, rows, fieldnames=None):
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open('w', encoding='utf-8-sig', newline='') as f:
-        if rows:
-            w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+        fields = fieldnames or (list(rows[0]) if rows else None)
+        if fields:
+            w = csv.DictWriter(f, fieldnames=fields); w.writeheader(); w.writerows(rows)
 
 def signature(df):
     return tuple(df.agg(F.count('*'), F.sum('Revenue'), F.sum('Quantity'),

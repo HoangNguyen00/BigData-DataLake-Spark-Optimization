@@ -13,7 +13,7 @@ def main():
         s.conf.set('spark.sql.autoBroadcastJoinThreshold', '-1')
         def stats(frame):
             return frame.groupBy('Country').agg(F.count('*').alias('SalesRows'), F.sum('Revenue').alias('Revenue')).orderBy('Country')
-        def pair(title, cases, expected=None):
+        def pair(title, cases, expected=None, validate=None):
             print('\n=== '+title+' ===', flush=True)
             local=[]
             for name, factory, marker in cases:
@@ -22,6 +22,7 @@ def main():
                 assert result == expected, name
                 plan=q._jdf.queryExecution().executedPlan().toString()
                 assert marker in plan, (name, plan)
+                if validate: validate(name,q)
                 plans.append(name+'\n'+plan)
                 local.append({'experiment':title,'method':name,'times_seconds':[], 'plan_marker':marker,'result_match':True,
                               'output_partitions':q.rdd.getNumPartitions()})
@@ -30,6 +31,7 @@ def main():
                     k=(i+j)%2; name,factory,_=cases[k]
                     t=time.perf_counter(); q=factory(); rows=q.collect(); elapsed=time.perf_counter()-t
                     assert rows == expected, name
+                    if validate: validate(name,q)
                     local[k]['times_seconds'].append(elapsed)
             for r in local:
                 r['median_seconds']=statistics.median(r['times_seconds'])
@@ -65,11 +67,29 @@ def main():
         print('CACHE_MATERIALIZATION_SECONDS='+str(cache_cost),flush=True)
         dim=d.select('Country').distinct().withColumn('CountryLabel',F.col('Country'))
         assert dim.count()==dim.select('Country').distinct().count()
-        def joined(hint):
-            return d.hint(hint).join(dim.hint(hint),'Country').groupBy('CountryLabel').agg(
+        join_evidence=[]
+        def validate_join(name,q):
+            if name!='broadcast': return
+            def visit(node):
+                yield node
+                for i in range(node.children().size()): yield from visit(node.children().apply(i))
+            nodes=[n for n in visit(q._jdf.queryExecution().executedPlan()) if n.nodeName()=='BroadcastHashJoin']
+            assert len(nodes)==1,'Expected one BroadcastHashJoin'
+            node=nodes[0]; right=node.right(); left=node.left()
+            cols=lambda n:[n.output().apply(i).name() for i in range(n.output().size())]
+            evidence={'build_side':node.buildSide().toString(),'right_columns':cols(right),'left_columns':cols(left),
+                      'right_has_broadcast_exchange':'BroadcastExchange' in right.toString(),
+                      'right_is_distinct_dimension':'HashAggregate' in right.toString()}
+            assert evidence['build_side']=='BuildRight',evidence
+            assert evidence['right_has_broadcast_exchange'] and evidence['right_is_distinct_dimension'],evidence
+            assert 'CountryLabel' in cols(right) and 'Revenue' not in cols(right) and 'Revenue' in cols(left),evidence
+            join_evidence.append(evidence)
+        def joined(broadcast):
+            frame=d.join(F.broadcast(dim),'Country') if broadcast else d.hint('merge').join(dim.hint('merge'),'Country')
+            return frame.groupBy('CountryLabel').agg(
                 F.count('*').alias('SalesRows'),F.sum('Revenue').alias('Revenue')).orderBy('CountryLabel')
-        join_result=pair('BROADCAST JOIN', [('sort_merge',lambda:joined('merge'),'SortMergeJoin'),
-                                           ('broadcast',lambda:joined('broadcast'),'BroadcastHashJoin')])
+        join_result=pair('BROADCAST JOIN', [('sort_merge',lambda:joined(False),'SortMergeJoin'),
+                                           ('broadcast',lambda:joined(True),'BroadcastHashJoin')],expected=expected,validate=validate_join)
         assert sum(r.SalesRows for r in join_result)==ref[0]
         assert sum(r.Revenue for r in join_result)==ref[1]
         s.conf.set('spark.sql.shuffle.partitions','32')
@@ -80,13 +100,17 @@ def main():
         pair('ADAPTIVE QUERY EXECUTION',[('aqe_off',lambda:aqe(False),'Exchange'),
                                          ('aqe_on',lambda:aqe(True),'AdaptiveSparkPlan')])
         aqe_plan=plans[-1]
+        coalesced='AQEShuffleRead' in aqe_plan and 'coalesced' in aqe_plan
+        reduced=records[-1]['output_partitions']<records[-2]['output_partitions']
+        assert coalesced and reduced, 'AQE_EXPERIMENT_NOT_MET: actual coalescing and fewer output partitions required'
         print('AQE_COALESCED='+str('coalesced' in aqe_plan),flush=True)
         result={'app_id':s.sparkContext.applicationId,'master':s.sparkContext.master,'spark_version':s.version,
                 'source_signature':ref,'warmup_per_method':1,'measured_runs':5,
                 'timing_scope':'join/AQE: fresh query construction and collect; cache: collect only; cache materialization excluded',
                 'cache_materialization_seconds':cache_cost,'cache_cost_includes_warmup':True,
                 'cache_rebuilt_outside_each_cached_measurement':True,'os_cache_reset':False,
-                'aqe_initial_shuffle_partitions':32,'aqe_coalesced_observed':'coalesced' in aqe_plan,
+                'aqe_initial_shuffle_partitions':32,'aqe_coalesced_observed':coalesced,'aqe_partitions_reduced':reduced,
+                'broadcast_dimension_rows':dim.count(),'broadcast_build_side':'BuildRight','broadcast_plan_checks':join_evidence,
                 'resource_config':{'executor_cores':2,'executor_memory':'1g','cores_max':2},'methods':records,'result':'PASS'}
         save_json(OUT/'03_optimization_metrics.json',result)
         save_csv(OUT/'03_optimization_metrics.csv',[{'experiment':r['experiment'],'method':r['method'],

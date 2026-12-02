@@ -1,0 +1,5 @@
+EXISTING_ENVIRONMENT_HEALTHY=PASS; not modified
+
+BUILD_INPUTS_READY=PASS; set process JAVA_HOME to runtime/java before setup_env.ps1
+
+No practices or benchmarks were run. Build staging: python portable_support/build_staging.py

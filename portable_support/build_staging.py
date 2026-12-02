@@ -3,6 +3,7 @@ import hashlib
 import json
 import shutil
 import zipfile
+from wheelhouse_integrity import verify_prepared_wheels
 from pathlib import Path
 
 R=Path(__file__).resolve().parents[1]; D=R/'portable_build/downloads'; S=R/'portable_build/06_BaiTapNhom_Portable'
@@ -15,6 +16,7 @@ def tree(src,dst):
     shutil.copytree(src,dst,dirs_exist_ok=True,ignore=shutil.ignore_patterns('__pycache__','*.pyc','_parquet_smoke'))
 def main():
     assert shutil.disk_usage(R).free>10*1024**3
+    verified=verify_prepared_wheels(R)
     assert digest(D/'java.zip')==(D/'java.sha256.txt').read_text().split()[0]
     for name in ['src','scripts','docs','datalake','results','screenshots','reports']: tree(R/name,S/name)
     tree(R/'data/raw',S/'data/raw')
@@ -26,7 +28,11 @@ def main():
     for name in ['README.md','requirements.txt']: shutil.copy2(R/name,S/name)
     shutil.copy2(R/'portable_build/requirements-lock.txt',S/'requirements-lock.txt')
     runtime=S/'runtime'; runtime.mkdir(exist_ok=True)
-    tree(D/'wheels',runtime/'wheels')
+    (runtime/'wheels').mkdir(parents=True,exist_ok=True)
+    unexpected={p.name for p in (runtime/'wheels').glob('*.whl')}-{row['file'] for row in verified}
+    if unexpected: raise RuntimeError('Unverified wheels in existing staging; use a fresh staging directory: '+str(sorted(unexpected)))
+    for row in verified: shutil.copy2(D/'wheels'/row['file'],runtime/'wheels'/row['file'])
+    shutil.copy2(D/'verified-wheels.json',runtime/'wheels/verified-wheels.json')
     java=runtime/'java'; java.mkdir(exist_ok=True)
     with zipfile.ZipFile(D/'java.zip') as z:
         prefix=z.namelist()[0].split('/')[0]+'/'

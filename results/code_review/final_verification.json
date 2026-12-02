@@ -1,0 +1,44 @@
+{
+  "result": "PASS",
+  "protected_files": 184,
+  "protected_sha256_unchanged": true,
+  "snapshot_filename_recovery": {
+    "count": 21,
+    "method": "Initial PowerShell snapshot had filename encoding loss; uniquely matched pre-test SHA within same directory, not guessed filenames"
+  },
+  "original_images": 24,
+  "old_packages": [
+    {
+      "name": "06_BaiTapNhom_AllInOne_Windows_x64.zip",
+      "bytes": 611659594,
+      "sha256": "8c1dbaf1e93d8b53b2194fa7e9566342dcfe6b33345533b1d0b7126c28db07bd",
+      "delivery_matches": true
+    },
+    {
+      "name": "06_BaiTapNhom_Source.zip",
+      "bytes": 33577084,
+      "sha256": "20e203294cd014872614a3b31815f5a2671bf345ad6d523c18dbc68d38a3c060",
+      "delivery_matches": true
+    },
+    {
+      "name": "DataLake_Spark_Report_Materials.zip",
+      "bytes": 2889965,
+      "sha256": "911b77dd8ad3dc25fb0bc599c1a414efdacd1ea8dc2a0cd9d3ce2fff9d7056f8",
+      "delivery_matches": true
+    }
+  ],
+  "python_files_syntax_checked": 30,
+  "secret_scan": "No matches for token/private-key/credential-assignment patterns; not a complete secret audit",
+  "forbidden_or_large_files": [],
+  "tests": {
+    "F01_F02": "PASS",
+    "F03_six_cases": "PASS",
+    "F04_F05_clean_restore": "PASS",
+    "restored_parquet_local": "PASS",
+    "restored_parquet_standalone": "PASS",
+    "portable_setup_local": "PASS",
+    "portable_standalone": "PASS",
+    "latest_staging_build": "PASS"
+  },
+  "scope": "Same Windows machine; cached runtime plus downloaded pinned PySpark sdist; no old ZIP updated; no Word or screenshot capture"
+}

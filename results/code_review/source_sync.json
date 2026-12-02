@@ -1,0 +1,231 @@
+{
+  "result": "PASS",
+  "source": "GitHub checkout fix/code-review",
+  "destination": "Original working project 06_BaiTapNhom",
+  "historical_packages_and_staging": "Unchanged pre-fix version, not synchronized",
+  "readme_and_repository_inventory": "GitHub-specific documents not copied over original project layout",
+  "files": [
+    {
+      "path": "src/03_spark_optimization.py",
+      "before_sha256": "0475436c80e94c478a6aac97f1b4b05ebb58692fbd8ece4af810d1c20406a1e9",
+      "after_sha256": "d7c0b5ef64442b97b2b399e8c5862028b9bfc55401e603948dca37c2a45cf076",
+      "two_copies_match": true
+    },
+    {
+      "path": "src/05_retail_analytics_app.py",
+      "before_sha256": "b89f0736301400e90b1be4de9be649f0ab8351baf633a66ec8fc8f53570f68cc",
+      "after_sha256": "19c4d6063f7f3f2d3128af1b818aba6924e816189d01ed1fd4083743edca43e2",
+      "two_copies_match": true
+    },
+    {
+      "path": "src/practice_common.py",
+      "before_sha256": "f3902fbd391cfb76399515d5ebaa8f85540c0872cf3f7e4a25ae642af9c7f24c",
+      "after_sha256": "e92642a0890de63e0e624a51a669683909374e997ebac7f2885710dd30f71f75",
+      "two_copies_match": true
+    },
+    {
+      "path": "portable_support/wheelhouse_integrity.py",
+      "before_sha256": null,
+      "after_sha256": "51bdfaf7c375edff8c27dbd53509db37173e624b02a88aa8c188f38dbe40dcc1",
+      "two_copies_match": true
+    },
+    {
+      "path": "portable_support/restore_build_inputs.py",
+      "before_sha256": "d47b9747ac31c86979456d084dbe08e513a78d794bbef10aaa593a07fec1fade",
+      "after_sha256": "4be7eab736b83b5bc749277aad9a56e623a70f7dfc6b74e1c4336e9382251618",
+      "two_copies_match": true
+    },
+    {
+      "path": "portable_support/build_staging.py",
+      "before_sha256": "d0ec8a1fc307723535914fa15399f0601113de564b820c5982fbe8c1552a0a1c",
+      "after_sha256": "149a6d2467c7186cc21ba1c7abd1ca1c73879f11e04762127c2725ca6802aa61",
+      "two_copies_match": true
+    },
+    {
+      "path": "scripts/test_review_apps.py",
+      "before_sha256": null,
+      "after_sha256": "6a224081c7e306dd987a3c6021e84882bf1be7e5f96293f469b7c11c682fc89a",
+      "two_copies_match": true
+    },
+    {
+      "path": "scripts/test_review_restore.py",
+      "before_sha256": null,
+      "after_sha256": "d0949a1ac71921afaf8e198a7cf6a8953e09ae3f3bb1147341ca3388d9a534d3",
+      "two_copies_match": true
+    },
+    {
+      "path": "docs/PINNED_RUNTIME_SOURCES.json",
+      "before_sha256": null,
+      "after_sha256": "a318b163b07afab3770b9ee7538e43222df262b2d3ad7424c557772c7223b587",
+      "two_copies_match": true
+    },
+    {
+      "path": "docs/WHEEL_SOURCES.json",
+      "before_sha256": null,
+      "after_sha256": "e97f7a0346d3c01643bd08acd70e8e0d24ce385620631f20353b793c6ea0d59d",
+      "two_copies_match": true
+    },
+    {
+      "path": "docs/DATA_SOURCE.json",
+      "before_sha256": null,
+      "after_sha256": "62ae22623743fc1e8158871c80ed7d2a0b3f21b876d42f3e042304b7cbff6aeb",
+      "two_copies_match": true
+    },
+    {
+      "path": "docs/CODE_REVIEW_FIX_REPORT.md",
+      "before_sha256": null,
+      "after_sha256": "a82bb0015d41788d2554c615e0c21298144ccef790098358d2ff81ff7294e868",
+      "two_copies_match": true
+    },
+    {
+      "path": "docs/FINAL_REPORT.md",
+      "before_sha256": "990a48134abd03d6d5497ce4c9b2f763ea2c73c20d2a3213ef220feb70e8c57b",
+      "after_sha256": "9a50226116ba9484044d3dcdfdc8743b59bb3772bea5c8f0c3524409c7556d42",
+      "two_copies_match": true
+    },
+    {
+      "path": "docs/REBUILD_FROM_SOURCE.md",
+      "before_sha256": null,
+      "after_sha256": "99a18d6fdb1e0b1a274ec13df68a78ccee248c17bfa89db3603bdf1bef37dc2b",
+      "two_copies_match": true
+    },
+    {
+      "path": "docs/RUNTIME_MANIFEST.md",
+      "before_sha256": "b70824025962eca555c4456b0c8dacf7fd8081ecf1f6c481fc49163653ca07ca",
+      "after_sha256": "da5100d4e71e3136f34dfcd6915f2d3d4f4863e1a301d0b90522a9356fcc46ca",
+      "two_copies_match": true
+    },
+    {
+      "path": "docs/SCREENSHOT_GUIDE.md",
+      "before_sha256": "528aafc5919d4c0917c2646fb5b23bd8921b5b0edbc2aff9d2ae1ae453c542a6",
+      "after_sha256": "6d9ac38fe0f4cc934a84897a69ed66869b15c11a19c35d0dcf82dbb5425dc4e0",
+      "two_copies_match": true
+    },
+    {
+      "path": "results/code_review/03_execution_plans.txt",
+      "before_sha256": null,
+      "after_sha256": "e20572d325368e7dd10e787050ae591b360b074fd2e9c0de281d8dccf4d9eb75",
+      "two_copies_match": true
+    },
+    {
+      "path": "results/code_review/03_optimization_comparison.png",
+      "before_sha256": null,
+      "after_sha256": "ce84bac4da13186134f4e9fd37bbcd5f47ef8ad58c7c06d192b9f6ec65a07f45",
+      "two_copies_match": true
+    },
+    {
+      "path": "results/code_review/03_optimization_metrics.csv",
+      "before_sha256": null,
+      "after_sha256": "f65734590b9a65aac57384c129a0ff0633bb000338076dcf717806baa1675027",
+      "two_copies_match": true
+    },
+    {
+      "path": "results/code_review/03_optimization_metrics.json",
+      "before_sha256": null,
+      "after_sha256": "6f66ee1598e54d5acb84edce8e083f6cbf50e67e9275c462180787765cea98fb",
+      "two_copies_match": true
+    },
+    {
+      "path": "results/code_review/05_regression.json",
+      "before_sha256": null,
+      "after_sha256": "4ce163e000da8c335331b03fad119970455f380c229808b3be9c4f1a51ff4659",
+      "two_copies_match": true
+    },
+    {
+      "path": "results/code_review/final_verification.json",
+      "before_sha256": null,
+      "after_sha256": "7c622907c077ba5b4107e094c269e7dec2922426347c5d007a80baf3863b701e",
+      "two_copies_match": true
+    },
+    {
+      "path": "results/code_review/protected_checksums.json",
+      "before_sha256": null,
+      "after_sha256": "af33c287300571fe5e8a088ab5ddd5a12e20c19b521af58cb7203b56d15010df",
+      "two_copies_match": true
+    },
+    {
+      "path": "results/code_review/restore_regression.json",
+      "before_sha256": null,
+      "after_sha256": "2940691807ff5e2c2614fed2af427cb6cd221949f54eb8e60338c60f7e1a175f",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/03_run.log",
+      "before_sha256": null,
+      "after_sha256": "de3d121e7b792989041ca27174e861d75b4d9a8c0a74c16f048d6ef3236989cb",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/05_run.log",
+      "before_sha256": null,
+      "after_sha256": "595855736887a051f0b2c1a9a218a0b083b144bb8efe5c263841347641218fcc",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/cache_check.log",
+      "before_sha256": null,
+      "after_sha256": "78043b53ede2bc38dd29381ddda613ea59c0e86976e4e3e72c23d35befc91402",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/portable_setup.log",
+      "before_sha256": null,
+      "after_sha256": "8abf996e9e47ac433bea98878c242123404b47ab82dd0ac989f9252b3f4abdce",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/portable_standalone.log",
+      "before_sha256": null,
+      "after_sha256": "a3738d544246ad22b42dec5a02fd401e1e8d4365cbd82e92a8f0fecce3683ad0",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/restored_parquet_local.log",
+      "before_sha256": null,
+      "after_sha256": "fcca396838ae607fb8e1ac5c4603351ce6a371372c1b7f23be424246ed095aa1",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/restored_parquet_standalone.log",
+      "before_sha256": null,
+      "after_sha256": "70b0b1480d64c58c811f849eda9b046f0518750ce27b92060556df1993912790",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/restore_healthy_rerun.log",
+      "before_sha256": null,
+      "after_sha256": "69586afcc3c08a6b01ea31220122841b857b8b040903cb0e7b0628afa9f51a60",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/restore_interrupted_creation.log",
+      "before_sha256": null,
+      "after_sha256": "1d2673406b874f647c7890919abee274bcbe55c356ef492622fb27c489e7b1e5",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/restore_interrupted_install.log",
+      "before_sha256": null,
+      "after_sha256": "889a149c6a82bf7d7ca1ad3d0398725142c3196d300cba2aceea4d7778faf6a6",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/restore_resumed.log",
+      "before_sha256": null,
+      "after_sha256": "69586afcc3c08a6b01ea31220122841b857b8b040903cb0e7b0628afa9f51a60",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/staging_build.log",
+      "before_sha256": null,
+      "after_sha256": "e5e163fd22051656d5b3c3fddc3a5c3d7ddf87d54a7bb690377b1730fcda6634",
+      "two_copies_match": true
+    },
+    {
+      "path": "logs/code_review/staging_recheck.log",
+      "before_sha256": null,
+      "after_sha256": "eba4c703ccfd0a09268cd55deb41bc1fbb66c23a1a5594295147ecbd5f8de1aa",
+      "two_copies_match": true
+    }
+  ]
+}

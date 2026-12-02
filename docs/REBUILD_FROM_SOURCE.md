@@ -23,7 +23,7 @@ Script yêu cầu 12 GiB trống, tạo .venv mới nếu chưa có; môi trư�
 
 Script khôi phục Java vào runtime/java, Hadoop Native vào tools/hadoop-3.3.5/bin; chỉ giải nén VC2010 để lấy DLL application-local, không chạy cài đặt VC lên hệ thống. Xem RUNTIME_MANIFEST.md về quyền phân phối chưa được xác minh đầy đủ. Dữ liệu nguồn: Chen (2015), Online Retail, UCI, CC BY 4.0; DATA_ATTRIBUTION.md và DATA_SOURCE.json có nguồn, schema, số byte và hash.
 
-Nhánh tải/cài mới chưa chạy lại trong đợt sắp xếp này để tránh tải/xây runtime không cần thiết. Các nguyên liệu hiện có đã được kiểm tra checksum; bộ Portable trước đó đã PASS trên bản sao sạch. Không đánh đồng hai phạm vi xác minh này.
+Khôi phục checkout sạch đã chạy thực tế sau code review, gồm tải sdist PySpark đã khóa SHA, build wheel mới, cài offline, phục hồi sau ngắt và Parquet local/Standalone. Xem CODE_REVIEW_FIX_REPORT.md. Kiểm thử trên cùng máy Windows, không phải chứng nhận máy khác.
 
 ## Xây dựng Portable
 
@@ -39,3 +39,11 @@ build_staging.py giữ nguyên mã thực hành, tạo runtime và sáu BAT. exp
 Muốn dùng chế độ .venv trực tiếp sau khôi phục, đặt `$env:JAVA_HOME` tới runtime/java rồi dot-source scripts/setup_env.ps1. Không chạy lại bài 1/2 vào bộ kết quả chốt; ưu tiên các BAT trong staging để đầu ra nằm trong runs.
 
 Các BAT ở gốc và các scripts/portable_* là mẫu triển khai; chúng cần runtime/checksums.json của bộ staging. config/portable_ports.example.json là mẫu cổng thử, chỉ sao chép thành portable_ports.json trong bộ chạy khi cần.
+
+## Phục hồi sau code review
+
+Wheelhouse phải đủ 18 gói khớp requirements-lock.txt. Mọi wheel được băm trước cài, pip dùng --require-hashes; build staging kiểm tra lại. PySpark cần sdist có SHA khóa kể cả khi dùng wheel lịch sử. Wheel build mới ghi checksum trong *.whl.build.json và verified-wheels.json, không yêu cầu bằng hash wheel lịch sử. Receipt cục bộ không phải chữ ký chứng thực nguồn.
+
+Không kết luận thành công từ sự tồn tại của .venv: kiểm tra Python 3.11.9, mọi phiên bản khóa, import và pip check. Cài trong .venv.preparing; ngắt có thể chạy lại. .venv khỏe mạnh giữ nguyên. Với .venv cũ hỏng, dừng các tiến trình dùng nó rồi truyền --replace-unhealthy để lưu bản cũ thành .venv.failed.<id> và chuyển môi trường mới; mặc định không thay nó. Wheel hỏng tại cache riêng cách ly .rejected.<id>; cache ngoài không sửa. Không chạy hai lần restore đồng thời vào một checkout. Sau đổi tên venv dùng python -m pip; console launcher có thể còn đường dẫn trước đổi tên.
+
+VC2010 chỉ giải nén với RunAsInvoker, không cài hệ thống. ZIP cũ có hard link: không ghi đè; lần xuất sau phải dùng thư mục/tên phiên bản mới. Staging kiểm thử không kèm ảnh hoặc Data Lake đã chạy đủ năm bài. Không tạo ZIP mới trong đợt này.

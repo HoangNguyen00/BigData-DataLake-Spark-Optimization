@@ -1,0 +1,67 @@
+[
+  {
+    "case": "full",
+    "result": "PASS",
+    "kpi": {
+      "sales_rows": 530104,
+      "positive_sales_revenue_gbp": "10666684.544000",
+      "distinct_invoices": 19960,
+      "known_customers": 4338,
+      "units": 5588376
+    },
+    "output": "results"
+  },
+  {
+    "case": "france",
+    "result": "PASS",
+    "kpi": {
+      "sales_rows": 1544,
+      "positive_sales_revenue_gbp": "31758.710000",
+      "distinct_invoices": 64,
+      "known_customers": 39,
+      "units": 17889
+    },
+    "output": "results\\filtered\\20261202_133336_59559e1f970d"
+  },
+  {
+    "case": "year",
+    "result": "PASS",
+    "kpi": {
+      "sales_rows": 488624,
+      "positive_sales_revenue_gbp": "9842938.404000",
+      "distinct_invoices": 18401,
+      "known_customers": 4219,
+      "units": 5229137
+    },
+    "output": "results\\filtered\\20261202_133350_6fcca10a676e"
+  },
+  {
+    "case": "month",
+    "result": "PASS",
+    "kpi": {
+      "sales_rows": 83369,
+      "positive_sales_revenue_gbp": "1509496.330000",
+      "distinct_invoices": 2769,
+      "known_customers": 1664,
+      "units": 754507
+    },
+    "output": "results\\filtered\\20261202_133408_4c7fbc5e5f1b"
+  },
+  {
+    "case": "empty",
+    "result": "PASS",
+    "kpi": {
+      "sales_rows": 0,
+      "positive_sales_revenue_gbp": "0.000000",
+      "distinct_invoices": 0,
+      "known_customers": 0,
+      "units": 0
+    },
+    "output": "results\\filtered\\20261202_133423_bdfc4526344e"
+  },
+  {
+    "case": "invalid_month",
+    "result": "PASS",
+    "exit_code": 2
+  }
+]

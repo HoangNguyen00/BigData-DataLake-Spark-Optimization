@@ -1,0 +1,445 @@
+OUTPUT_DIRECTORY=GITHUB_ROOT\portable_build\review_fix\apps\results
+
+python.exe : Setting default log level to "WARN".
+
+At line:2 char:78
+
++ ... 'Continue'; & $env:PYSPARK_PYTHON scripts/test_review_apps.py --05 *> ...
+
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : NotSpecified: (Setting default log level to "WARN".:String) [], RemoteException
+
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+
+SPARK_APP_ID=app-20261202133313-0015
+
+SPARK_MASTER=spark://127.0.0.1:7077
+
+SPARK_WEB_UI=http://127.0.0.1:4040
+
+
+
+=== RETAIL ANALYTICS - APPLICATION ===
+
+=== KEY PERFORMANCE INDICATORS ===
+
+sales_rows 530104
+
+positive_sales_revenue_gbp 10666684.544000
+
+distinct_invoices 19960
+
+known_customers 4338
+
+units 5588376
+
+
+
+=== MONTHLY SALES ===
+
+{'year': 2010, 'month': 12, 'SalesRows': 41480, 'Revenue': Decimal('823746.140000')}
+
+{'year': 2011, 'month': 1, 'SalesRows': 34306, 'Revenue': Decimal('691364.560000')}
+
+{'year': 2011, 'month': 2, 'SalesRows': 27105, 'Revenue': Decimal('523631.890000')}
+
+{'year': 2011, 'month': 3, 'SalesRows': 35803, 'Revenue': Decimal('717639.360000')}
+
+{'year': 2011, 'month': 4, 'SalesRows': 29096, 'Revenue': Decimal('537808.621000')}
+
+{'year': 2011, 'month': 5, 'SalesRows': 36164, 'Revenue': Decimal('770536.020000')}
+
+{'year': 2011, 'month': 6, 'SalesRows': 35977, 'Revenue': Decimal('761739.900000')}
+
+{'year': 2011, 'month': 7, 'SalesRows': 38645, 'Revenue': Decimal('719221.191000')}
+
+{'year': 2011, 'month': 8, 'SalesRows': 34483, 'Revenue': Decimal('759138.380000')}
+
+{'year': 2011, 'month': 9, 'SalesRows': 49261, 'Revenue': Decimal('1058590.172000')}
+
+{'year': 2011, 'month': 10, 'SalesRows': 59304, 'Revenue': Decimal('1154979.300000')}
+
+{'year': 2011, 'month': 11, 'SalesRows': 83369, 'Revenue': Decimal('1509496.330000')}
+
+{'year': 2011, 'month': 12, 'SalesRows': 25111, 'Revenue': Decimal('638792.680000')}
+
+
+
+=== TOP COUNTRIES ===
+
+{'Country': 'United Kingdom', 'SalesRows': 485123, 'Revenue': Decimal('9025222.084000')}
+
+{'Country': 'Netherlands', 'SalesRows': 2359, 'Revenue': Decimal('285446.340000')}
+
+{'Country': 'EIRE', 'SalesRows': 7890, 'Revenue': Decimal('283453.960000')}
+
+{'Country': 'Germany', 'SalesRows': 9040, 'Revenue': Decimal('228867.140000')}
+
+{'Country': 'France', 'SalesRows': 8407, 'Revenue': Decimal('209715.110000')}
+
+{'Country': 'Australia', 'SalesRows': 1182, 'Revenue': Decimal('138521.310000')}
+
+{'Country': 'Spain', 'SalesRows': 2484, 'Revenue': Decimal('61577.110000')}
+
+{'Country': 'Switzerland', 'SalesRows': 1966, 'Revenue': Decimal('57089.900000')}
+
+{'Country': 'Belgium', 'SalesRows': 2031, 'Revenue': Decimal('41196.340000')}
+
+{'Country': 'Sweden', 'SalesRows': 451, 'Revenue': Decimal('38378.330000')}
+
+
+
+=== TOP PRODUCTS ===
+
+{'StockCode': 'DOT', 'Units': 706, 'Revenue': Decimal('206248.770000')}
+
+{'StockCode': '22423', 'Units': 13879, 'Revenue': Decimal('174484.740000')}
+
+{'StockCode': '23843', 'Units': 80995, 'Revenue': Decimal('168469.600000')}
+
+{'StockCode': '85123A', 'Units': 37660, 'Revenue': Decimal('104518.800000')}
+
+{'StockCode': '47566', 'Units': 18295, 'Revenue': Decimal('99504.330000')}
+
+{'StockCode': '85099B', 'Units': 48474, 'Revenue': Decimal('94340.050000')}
+
+{'StockCode': '23166', 'Units': 78033, 'Revenue': Decimal('81700.920000')}
+
+{'StockCode': 'M', 'Units': 7224, 'Revenue': Decimal('78110.270000')}
+
+{'StockCode': 'POST', 'Units': 3150, 'Revenue': Decimal('78101.880000')}
+
+{'StockCode': '23084', 'Units': 30788, 'Revenue': Decimal('66964.990000')}
+
+
+
+=== DATA RECONCILIATION ===
+
+Gold full tables: PASS | Filter scope: PASS
+
+PRACTICE_05_RESULT=PASS
+
+OUTPUT_DIRECTORY=GITHUB_ROOT\portable_build\review_fix\apps\results\filtered\20261202_133336_59559e1f970d
+
+SPARK_APP_ID=app-20261202133336-0016
+
+SPARK_MASTER=spark://127.0.0.1:7077
+
+SPARK_WEB_UI=http://127.0.0.1:4040
+
+
+
+=== RETAIL ANALYTICS - APPLICATION ===
+
+=== KEY PERFORMANCE INDICATORS ===
+
+sales_rows 1544
+
+positive_sales_revenue_gbp 31758.710000
+
+distinct_invoices 64
+
+known_customers 39
+
+units 17889
+
+
+
+=== MONTHLY SALES ===
+
+{'year': 2011, 'month': 11, 'SalesRows': 1544, 'Revenue': Decimal('31758.710000')}
+
+
+
+=== TOP COUNTRIES ===
+
+{'Country': 'France', 'SalesRows': 1544, 'Revenue': Decimal('31758.710000')}
+
+
+
+=== TOP PRODUCTS ===
+
+{'StockCode': '23084', 'Units': 1510, 'Revenue': Decimal('2737.120000')}
+
+{'StockCode': 'POST', 'Units': 141, 'Revenue': Decimal('2538.000000')}
+
+{'StockCode': '21731', 'Units': 271, 'Revenue': Decimal('447.150000')}
+
+{'StockCode': '22423', 'Units': 35, 'Revenue': Decimal('446.250000')}
+
+{'StockCode': '23480', 'Units': 116, 'Revenue': Decimal('435.000000')}
+
+{'StockCode': '84879', 'Units': 224, 'Revenue': Decimal('340.160000')}
+
+{'StockCode': '22326', 'Units': 102, 'Revenue': Decimal('300.900000')}
+
+{'StockCode': '22492', 'Units': 360, 'Revenue': Decimal('234.000000')}
+
+{'StockCode': '22727', 'Units': 60, 'Revenue': Decimal('225.000000')}
+
+{'StockCode': '20750', 'Units': 28, 'Revenue': Decimal('222.600000')}
+
+
+
+=== DATA RECONCILIATION ===
+
+Gold full tables: PASS | Filter scope: PASS
+
+PRACTICE_05_RESULT=PASS
+
+OUTPUT_DIRECTORY=GITHUB_ROOT\portable_build\review_fix\apps\results\filtered\20261202_133350_6fcca10a676e
+
+SPARK_APP_ID=app-20261202133350-0017
+
+SPARK_MASTER=spark://127.0.0.1:7077
+
+SPARK_WEB_UI=http://127.0.0.1:4040
+
+
+
+=== RETAIL ANALYTICS - APPLICATION ===
+
+=== KEY PERFORMANCE INDICATORS ===
+
+sales_rows 488624
+
+positive_sales_revenue_gbp 9842938.404000
+
+distinct_invoices 18401
+
+known_customers 4219
+
+units 5229137
+
+
+
+=== MONTHLY SALES ===
+
+{'year': 2011, 'month': 1, 'SalesRows': 34306, 'Revenue': Decimal('691364.560000')}
+
+{'year': 2011, 'month': 2, 'SalesRows': 27105, 'Revenue': Decimal('523631.890000')}
+
+{'year': 2011, 'month': 3, 'SalesRows': 35803, 'Revenue': Decimal('717639.360000')}
+
+{'year': 2011, 'month': 4, 'SalesRows': 29096, 'Revenue': Decimal('537808.621000')}
+
+{'year': 2011, 'month': 5, 'SalesRows': 36164, 'Revenue': Decimal('770536.020000')}
+
+{'year': 2011, 'month': 6, 'SalesRows': 35977, 'Revenue': Decimal('761739.900000')}
+
+{'year': 2011, 'month': 7, 'SalesRows': 38645, 'Revenue': Decimal('719221.191000')}
+
+{'year': 2011, 'month': 8, 'SalesRows': 34483, 'Revenue': Decimal('759138.380000')}
+
+{'year': 2011, 'month': 9, 'SalesRows': 49261, 'Revenue': Decimal('1058590.172000')}
+
+{'year': 2011, 'month': 10, 'SalesRows': 59304, 'Revenue': Decimal('1154979.300000')}
+
+{'year': 2011, 'month': 11, 'SalesRows': 83369, 'Revenue': Decimal('1509496.330000')}
+
+{'year': 2011, 'month': 12, 'SalesRows': 25111, 'Revenue': Decimal('638792.680000')}
+
+
+
+=== TOP COUNTRIES ===
+
+{'Country': 'United Kingdom', 'SalesRows': 445899, 'Revenue': Decimal('8276953.104000')}
+
+{'Country': 'Netherlands', 'SalesRows': 2287, 'Revenue': Decimal('276661.860000')}
+
+{'Country': 'EIRE', 'SalesRows': 7517, 'Revenue': Decimal('273420.700000')}
+
+{'Country': 'Germany', 'SalesRows': 8528, 'Revenue': Decimal('213626.000000')}
+
+{'Country': 'France', 'SalesRows': 7973, 'Revenue': Decimal('200098.800000')}
+
+{'Country': 'Australia', 'SalesRows': 1150, 'Revenue': Decimal('137488.460000')}
+
+{'Country': 'Spain', 'SalesRows': 2409, 'Revenue': Decimal('59733.380000')}
+
+{'Country': 'Switzerland', 'SalesRows': 1917, 'Revenue': Decimal('55784.980000')}
+
+{'Country': 'Belgium', 'SalesRows': 1936, 'Revenue': Decimal('39386.430000')}
+
+{'Country': 'Sweden', 'SalesRows': 425, 'Revenue': Decimal('34544.030000')}
+
+
+
+=== TOP PRODUCTS ===
+
+{'StockCode': 'DOT', 'Units': 652, 'Revenue': Decimal('181577.580000')}
+
+{'StockCode': '23843', 'Units': 80995, 'Revenue': Decimal('168469.600000')}
+
+{'StockCode': '22423', 'Units': 11786, 'Revenue': Decimal('146614.780000')}
+
+{'StockCode': '47566', 'Units': 18058, 'Revenue': Decimal('98296.590000')}
+
+{'StockCode': '85123A', 'Units': 33908, 'Revenue': Decimal('94083.440000')}
+
+{'StockCode': '85099B', 'Units': 46323, 'Revenue': Decimal('90320.900000')}
+
+{'StockCode': '23166', 'Units': 78033, 'Revenue': Decimal('81700.920000')}
+
+{'StockCode': 'M', 'Units': 7023, 'Revenue': Decimal('75632.560000')}
+
+{'StockCode': 'POST', 'Units': 2930, 'Revenue': Decimal('73671.880000')}
+
+{'StockCode': '23084', 'Units': 30788, 'Revenue': Decimal('66964.990000')}
+
+
+
+=== DATA RECONCILIATION ===
+
+Gold full tables: PASS | Filter scope: PASS
+
+PRACTICE_05_RESULT=PASS
+
+OUTPUT_DIRECTORY=GITHUB_ROOT\portable_build\review_fix\apps\results\filtered\20261202_133408_4c7fbc5e5f1b
+
+SPARK_APP_ID=app-20261202133408-0018
+
+SPARK_MASTER=spark://127.0.0.1:7077
+
+SPARK_WEB_UI=http://127.0.0.1:4040
+
+
+
+=== RETAIL ANALYTICS - APPLICATION ===
+
+=== KEY PERFORMANCE INDICATORS ===
+
+sales_rows 83369
+
+positive_sales_revenue_gbp 1509496.330000
+
+distinct_invoices 2769
+
+known_customers 1664
+
+units 754507
+
+
+
+=== MONTHLY SALES ===
+
+{'year': 2011, 'month': 11, 'SalesRows': 83369, 'Revenue': Decimal('1509496.330000')}
+
+
+
+=== TOP COUNTRIES ===
+
+{'Country': 'United Kingdom', 'SalesRows': 77475, 'Revenue': Decimal('1325346.210000')}
+
+{'Country': 'France', 'SalesRows': 1544, 'Revenue': Decimal('31758.710000')}
+
+{'Country': 'EIRE', 'SalesRows': 1070, 'Revenue': Decimal('30738.430000')}
+
+{'Country': 'Germany', 'SalesRows': 1094, 'Revenue': Decimal('28025.020000')}
+
+{'Country': 'Netherlands', 'SalesRows': 225, 'Revenue': Decimal('25874.010000')}
+
+{'Country': 'Spain', 'SalesRows': 304, 'Revenue': Decimal('8678.960000')}
+
+{'Country': 'Japan', 'SalesRows': 32, 'Revenue': Decimal('8460.080000')}
+
+{'Country': 'Switzerland', 'SalesRows': 225, 'Revenue': Decimal('8118.960000')}
+
+{'Country': 'Australia', 'SalesRows': 41, 'Revenue': Decimal('7242.720000')}
+
+{'Country': 'Norway', 'SalesRows': 182, 'Revenue': Decimal('6527.500000')}
+
+
+
+=== TOP PRODUCTS ===
+
+{'StockCode': 'DOT', 'Units': 47, 'Revenue': Decimal('36905.400000')}
+
+{'StockCode': '23084', 'Units': 14954, 'Revenue': Decimal('34556.720000')}
+
+{'StockCode': '22086', 'Units': 7908, 'Revenue': Decimal('28985.040000')}
+
+{'StockCode': '22197', 'Units': 12460, 'Revenue': Decimal('14195.600000')}
+
+{'StockCode': '85123A', 'Units': 4910, 'Revenue': Decimal('14136.700000')}
+
+{'StockCode': '22423', 'Units': 1054, 'Revenue': Decimal('13799.580000')}
+
+{'StockCode': '22910', 'Units': 3827, 'Revenue': Decimal('12944.490000')}
+
+{'StockCode': '23355', 'Units': 2362, 'Revenue': Decimal('11824.420000')}
+
+{'StockCode': '85099B', 'Units': 5909, 'Revenue': Decimal('11641.370000')}
+
+{'StockCode': '79321', 'Units': 2092, 'Revenue': Decimal('11485.770000')}
+
+
+
+=== DATA RECONCILIATION ===
+
+Gold full tables: PASS | Filter scope: PASS
+
+PRACTICE_05_RESULT=PASS
+
+OUTPUT_DIRECTORY=GITHUB_ROOT\portable_build\review_fix\apps\results\filtered\20261202_133423_bdfc4526344e
+
+SPARK_APP_ID=app-20261202133423-0019
+
+SPARK_MASTER=spark://127.0.0.1:7077
+
+SPARK_WEB_UI=http://127.0.0.1:4040
+
+
+
+=== RETAIL ANALYTICS - APPLICATION ===
+
+=== KEY PERFORMANCE INDICATORS ===
+
+sales_rows 0
+
+positive_sales_revenue_gbp 0.000000
+
+distinct_invoices 0
+
+known_customers 0
+
+units 0
+
+
+
+=== MONTHLY SALES ===
+
+
+
+=== TOP COUNTRIES ===
+
+
+
+=== TOP PRODUCTS ===
+
+
+
+=== DATA RECONCILIATION ===
+
+Gold full tables: PASS | Filter scope: PASS
+
+PRACTICE_05_RESULT=PASS
+
+usage: 05 [-h] [--year YEAR] [--month MONTH] [--country COUNTRY]
+
+          [--output-dir OUTPUT_DIR]
+
+05: error: month must be 1..12
+
+F03_REGRESSION=PASS
+
+SUCCESS: The process with PID 24188 (child process of PID 27452) has been terminated.
+
+SUCCESS: The process with PID 27452 (child process of PID 17032) has been terminated.
+
+SUCCESS: The process with PID 17032 (child process of PID 25756) has been terminated.

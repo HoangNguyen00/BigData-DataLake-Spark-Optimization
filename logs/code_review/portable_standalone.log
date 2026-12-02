@@ -1,0 +1,63 @@
+powershell.exe : Setting default log level to "WARN".
+At line:4 char:1
++ & powershell.exe -NoProfile -ExecutionPolicy Bypass -Command ". '$sta ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Setting default log level to "WARN".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+{
+  "result": "PASS",
+  "python": "GITHUB_ROOT\\portable_build\\review_fix\\clean_checkout\\portable_build\\06_BaiTapNhom_Portable\\runtime\\python\\python.exe",
+  "master": "spark://127.0.0.1:7077",
+  "java_home": "GITHUB_ROOT\\portable_build\\review_fix\\clean_checkout\\portable_build\\06_BaiTapNhom_Portable\\runtime\\java",
+  "spark": "3.5.8",
+  "java_version": "17.0.21.1",
+  "scala": "2.12.18",
+  "hadoop_client": "3.3.4",
+  "native_loaded": true,
+  "python_worker": [
+    [
+      1,
+      "GITHUB_ROOT\\portable_build\\review_fix\\clean_checkout\\portable_build\\06_BaiTapNhom_Portable\\runtime\\python\\python.exe"
+    ],
+    [
+      2,
+      "GITHUB_ROOT\\portable_build\\review_fix\\clean_checkout\\portable_build\\06_BaiTapNhom_Portable\\runtime\\python\\python.exe"
+    ],
+    [
+      3,
+      "GITHUB_ROOT\\portable_build\\review_fix\\clean_checkout\\portable_build\\06_BaiTapNhom_Portable\\runtime\\python\\python.exe"
+    ]
+  ],
+  "versions": {
+    "contourpy": "1.3.3",
+    "cycler": "0.12.1",
+    "et_xmlfile": "2.0.0",
+    "fonttools": "4.69.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "openpyxl": "3.1.5",
+    "packaging": "26.4",
+    "pandas": "3.1.2",
+    "pillow": "13.0.0",
+    "pip": "26.3",
+    "py4j": "0.10.9.9",
+    "pyparsing": "3.3.3",
+    "pyspark": "3.5.8",
+    "python-dateutil": "4.0.0",
+    "setuptools": "65.5.0",
+    "tzdata": "2026.6"
+  },
+  "app_id": "app-20261202134301-0021",
+  "ui": "http://127.0.0.1:4040",
+  "output": "GITHUB_ROOT\\portable_build\\review_fix\\clean_checkout\\portable_build\\06_BaiTapNhom_Portable\\logs\\smoke\\1796193770086813800",
+  "loaded_msvcr100": [
+    "GITHUB_ROOT\\portable_build\\review_fix\\clean_checkout\\portable_build\\06_BaiTapNhom_Portable\\runtime\\java\\bin\\MSVCR100.dll"
+  ]
+}
+SYSTEM_CHECK=PASS
+SUCCESS: The process with PID 25680 (child process of PID 11336) has been terminated.
+SUCCESS: The process with PID 11336 (child process of PID 23376) has been terminated.
+SUCCESS: The process with PID 23376 (child process of PID 27624) has been terminated.
