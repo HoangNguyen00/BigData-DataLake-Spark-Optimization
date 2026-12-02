@@ -4,7 +4,7 @@ Repository mã nguồn của bài tập nhóm: tổ chức Data Lake, tối ưu 
 
 ## Trạng thái
 
-Cả năm bài và bộ Portable đã được kiểm thử thực tế trên cùng máy xây dựng. Kết quả chốt ở results; không chạy benchmark để thay số liệu báo cáo. Source-only: repository không chứa Java/Python runtime, .venv, Hadoop binary, dữ liệu nguồn, Data Lake hay ảnh minh chứng. Các BAT ở gốc là launcher cho bộ All-in-One sau khi staging, không chạy được ngay trên một checkout chưa thiết lập.
+Cả năm bài và bộ Portable đã được kiểm thử thực tế trên cùng máy xây dựng. Kết quả lịch sử ở results giữ nguyên; kết quả Bài 3 sửa review ở results/code_review, chờ duyệt thay bộ cũ. Source-only: repository không chứa Java/Python runtime, .venv, Hadoop binary, dữ liệu nguồn, Data Lake hay ảnh minh chứng. Các BAT ở gốc là launcher cho bộ All-in-One sau khi staging, không chạy được ngay trên một checkout chưa thiết lập.
 
 ## Khôi phục và sử dụng
 
@@ -29,8 +29,8 @@ Silver: 530104 dòng bán hàng hợp lệ; doanh thu bán hàng dương 1066668
 
 ## Cấu trúc và giới hạn
 
-Xem [PROJECT_STRUCTURE](docs/PROJECT_STRUCTURE.md) và [nguồn dữ liệu](docs/DATA_SOURCE.json). Mã xây dựng Portable trong portable_support được giữ đầy đủ; runtime và wheelhouse là đầu vào tái tạo, không đưa vào Git. restore_build_inputs kiểm tra checksum từ PINNED_RUNTIME_SOURCES.json/DATA_SOURCE.json; chế độ --check-cache đã được kiểm tra chỉ đọc. Nhánh tải/cài mới của script khôi phục vừa bổ sung chưa được chạy trong đợt dọn dẹp này.
+Xem [PROJECT_STRUCTURE](docs/PROJECT_STRUCTURE.md) và [nguồn dữ liệu](docs/DATA_SOURCE.json). Mã xây dựng Portable trong portable_support được giữ đầy đủ; runtime và wheelhouse là đầu vào tái tạo, không đưa vào Git. restore_build_inputs kiểm tra checksum từ PINNED_RUNTIME_SOURCES.json/DATA_SOURCE.json; chế độ --check-cache đã được kiểm tra chỉ đọc. Khôi phục checkout sạch và phục hồi cài đặt bị ngắt đã được kiểm thử thực tế, xem báo cáo code review.
 
-Các bài thực hành không đổi thuật toán. Tài liệu/log bản sao đã thay đường dẫn cá nhân bằng placeholder; không coi placeholder là đường dẫn chạy thực tế. Chỉ dùng docs/PROJECT_STRUCTURE.md để hiểu bố cục hiện tại; các báo cáo cũ mô tả trạng thái tại lần đo tương ứng. 24 ảnh giữ ở dự án làm việc, chờ xác nhận trước khi thêm GitHub. Biểu đồ results/*.png là đầu ra phân tích, được giữ lại.
+Bài 1/2 giữ nguyên. Bài 3 sửa phía broadcast và kiểm tra AQE; Bài 5 bảo vệ kết quả khi lọc. Tài liệu/log bản sao đã thay đường dẫn cá nhân bằng placeholder; không coi placeholder là đường dẫn chạy thực tế. Chỉ dùng docs/PROJECT_STRUCTURE.md để hiểu bố cục hiện tại; các báo cáo cũ mô tả trạng thái tại lần đo tương ứng. 24 ảnh giữ ở dự án làm việc, chờ xác nhận trước khi thêm GitHub. Biểu đồ results/*.png là đầu ra phân tích, được giữ lại.
 
-Giới hạn path, kiểm thử một máy và quyền phân phối thành phần bên thứ ba được ghi trong [RUNTIME_MANIFEST](docs/RUNTIME_MANIFEST.md). Chưa commit, push hoặc tạo remote repository.
+Giới hạn path, kiểm thử một máy và quyền phân phối thành phần bên thứ ba được ghi trong [RUNTIME_MANIFEST](docs/RUNTIME_MANIFEST.md). Repository Private: [HoangNguyen00/BigData-DataLake-Spark-Optimization](https://github.com/HoangNguyen00/BigData-DataLake-Spark-Optimization). Bản sửa trên fix/code-review, chưa merge main. Xem [báo cáo sửa và kiểm thử](docs/CODE_REVIEW_FIX_REPORT.md).

@@ -1,0 +1,204 @@
+{
+  "app_id": "app-20261202133048-0014",
+  "master": "spark://127.0.0.1:7077",
+  "spark_version": "3.5.8",
+  "source_signature": [
+    530104,
+    "10666684.544000",
+    5588376,
+    "6746571736859341714699"
+  ],
+  "warmup_per_method": 1,
+  "measured_runs": 5,
+  "timing_scope": "join/AQE: fresh query construction and collect; cache: collect only; cache materialization excluded",
+  "cache_materialization_seconds": [
+    2.535731800002395,
+    1.416962200004491,
+    1.3618379999970784,
+    1.1365263000043342,
+    1.392926799991983,
+    1.3931583000085084
+  ],
+  "cache_cost_includes_warmup": true,
+  "cache_rebuilt_outside_each_cached_measurement": true,
+  "os_cache_reset": false,
+  "aqe_initial_shuffle_partitions": 32,
+  "aqe_coalesced_observed": true,
+  "aqe_partitions_reduced": true,
+  "broadcast_dimension_rows": 38,
+  "broadcast_build_side": "BuildRight",
+  "broadcast_plan_checks": [
+    {
+      "build_side": "BuildRight",
+      "right_columns": [
+        "Country",
+        "CountryLabel"
+      ],
+      "left_columns": [
+        "Country",
+        "Revenue"
+      ],
+      "right_has_broadcast_exchange": true,
+      "right_is_distinct_dimension": true
+    },
+    {
+      "build_side": "BuildRight",
+      "right_columns": [
+        "Country",
+        "CountryLabel"
+      ],
+      "left_columns": [
+        "Country",
+        "Revenue"
+      ],
+      "right_has_broadcast_exchange": true,
+      "right_is_distinct_dimension": true
+    },
+    {
+      "build_side": "BuildRight",
+      "right_columns": [
+        "Country",
+        "CountryLabel"
+      ],
+      "left_columns": [
+        "Country",
+        "Revenue"
+      ],
+      "right_has_broadcast_exchange": true,
+      "right_is_distinct_dimension": true
+    },
+    {
+      "build_side": "BuildRight",
+      "right_columns": [
+        "Country",
+        "CountryLabel"
+      ],
+      "left_columns": [
+        "Country",
+        "Revenue"
+      ],
+      "right_has_broadcast_exchange": true,
+      "right_is_distinct_dimension": true
+    },
+    {
+      "build_side": "BuildRight",
+      "right_columns": [
+        "Country",
+        "CountryLabel"
+      ],
+      "left_columns": [
+        "Country",
+        "Revenue"
+      ],
+      "right_has_broadcast_exchange": true,
+      "right_is_distinct_dimension": true
+    },
+    {
+      "build_side": "BuildRight",
+      "right_columns": [
+        "Country",
+        "CountryLabel"
+      ],
+      "left_columns": [
+        "Country",
+        "Revenue"
+      ],
+      "right_has_broadcast_exchange": true,
+      "right_is_distinct_dimension": true
+    }
+  ],
+  "resource_config": {
+    "executor_cores": 2,
+    "executor_memory": "1g",
+    "cores_max": 2
+  },
+  "methods": [
+    {
+      "experiment": "CACHE OPTIMIZATION",
+      "method": "no_cache",
+      "times_seconds": [
+        0.9208842999942135,
+        0.6049320000020089,
+        0.8025471000000834,
+        0.5792589999909978,
+        0.672380299991346
+      ],
+      "median_seconds": 0.672380299991346,
+      "result_match": true
+    },
+    {
+      "experiment": "CACHE OPTIMIZATION",
+      "method": "cache",
+      "times_seconds": [
+        0.7066875999880722,
+        0.5163226000004215,
+        0.4028832999902079,
+        0.4114727000123821,
+        0.7009620999888284
+      ],
+      "median_seconds": 0.5163226000004215,
+      "result_match": true
+    },
+    {
+      "experiment": "BROADCAST JOIN",
+      "method": "sort_merge",
+      "times_seconds": [
+        1.417530299993814,
+        1.864969399990514,
+        1.7402395000099204,
+        1.5388918999960879,
+        1.3889855000015814
+      ],
+      "plan_marker": "SortMergeJoin",
+      "result_match": true,
+      "output_partitions": 8,
+      "median_seconds": 1.5388918999960879
+    },
+    {
+      "experiment": "BROADCAST JOIN",
+      "method": "broadcast",
+      "times_seconds": [
+        1.254814499989152,
+        1.1416105999960564,
+        0.7986160000000382,
+        1.130208100003074,
+        0.7738017999945441
+      ],
+      "plan_marker": "BroadcastHashJoin",
+      "result_match": true,
+      "output_partitions": 8,
+      "median_seconds": 1.130208100003074
+    },
+    {
+      "experiment": "ADAPTIVE QUERY EXECUTION",
+      "method": "aqe_off",
+      "times_seconds": [
+        3.6174432000116212,
+        3.2232685999915702,
+        4.255498999991687,
+        3.933726500006742,
+        3.50963079999201
+      ],
+      "plan_marker": "Exchange",
+      "result_match": true,
+      "output_partitions": 32,
+      "median_seconds": 3.6174432000116212
+    },
+    {
+      "experiment": "ADAPTIVE QUERY EXECUTION",
+      "method": "aqe_on",
+      "times_seconds": [
+        1.3129309000069043,
+        0.8275915999984136,
+        1.0070123000041349,
+        1.136398200003896,
+        0.8057199000031687
+      ],
+      "plan_marker": "AdaptiveSparkPlan",
+      "result_match": true,
+      "output_partitions": 1,
+      "median_seconds": 1.0070123000041349
+    }
+  ],
+  "result": "PASS"
+}

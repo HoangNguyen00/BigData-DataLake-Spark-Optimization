@@ -1,4 +1,6 @@
 .venv/
+.venv.preparing/
+.venv.failed.*/
 .deps/
 tools/
 portable_build/

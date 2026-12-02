@@ -1,3 +1,5 @@
+> Cập nhật 02/12/2026: các phần dưới ghi nhận lịch sử theo phiên kiểm thử. Hiện tại repository Private đã tồn tại, dự án làm việc có 24 ảnh, ba ZIP lịch sử giữ nguyên. Bản sửa fix/code-review chưa merge. Xem [CODE_REVIEW_FIX_REPORT.md](CODE_REVIEW_FIX_REPORT.md). Các câu “chưa tạo repository”, “thiếu ảnh”, “chưa chạy khôi phục mới” bên dưới chỉ mô tả thời điểm cũ.
+
 # Hướng dẫn thực hành năm bài
 
 ## Chuẩn bị
@@ -57,4 +59,4 @@ Bài tập: phân biệt tổng executor run time và thời gian trôi qua; nh�
 5. Đối chiếu chữ ký phạm vi lọc với phép lọc độc lập và tổng các bảng với KPI. Gold toàn bộ kiểm tra riêng.
 6. Xem CSV đầy đủ, JSON, dashboard PNG trong đúng thư mục. Không có giao dịch thì doanh thu/số lượng bằng 0.
 
-Ví dụ `F.countDistinct('InvoiceNo')` đếm hóa đơn, không phải số dòng. CustomerID thiếu không tính là khách hàng. Doanh thu bán hàng dương không phải doanh thu thuần/lợi nhuận. Bài tập: giải thích tháng 12/2011 chưa đủ tháng và vì sao dùng StockCode thay Description làm khóa.
+Ví dụ `F.countDistinct('InvoiceNo')` đếm hóa đơn, không phải số dòng. CustomerID thiếu không tính là khách hàng. Doanh thu bán hàng dương không phải doanh thu thuần/lợi nhuận. Bài tập: giải thích tháng 12/2011 chưa đủ tháng và vì sao dùng StockCode thay Description làm khóa.

@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "new_checkout": true,
+  "interrupted_creation_recovered": true,
+  "interrupted_install_recovered": true,
+  "corrupt_wheels_quarantined": true,
+  "healthy_env_metadata_preserved": true,
+  "pyspark_build": {
+    "source_url": "https://files.pythonhosted.org/packages/80/5a/3806f44eb47387e8af803508cdd6bbc0df784febf4dc010700be04a1ff89/pyspark-3.5.8.tar.gz",
+    "source_sha256": "54cca0767b21b40e3953ad1d30f8601c53abf9cbda763653289cdcfcac52313c",
+    "wheel_sha256": "88f858be7306308af500fe0f29f82cabdc16ef11d05613cdbfcab456fe2301d9",
+    "built_from_verified_source": true,
+    "reviewed_historical_wheel": false,
+    "verified_at_unix": 1796193528.7068949,
+    "note": "New builds may differ in wheel SHA; source SHA is locked. Local receipt is not a signed attestation."
+  }
+}

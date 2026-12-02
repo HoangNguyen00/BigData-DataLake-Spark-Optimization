@@ -1,0 +1,111 @@
+Processing .\portable_build\downloads\pyspark-3.5.8.tar.gz
+
+  Installing build dependencies: started
+
+  Installing build dependencies: finished with status 'done'
+
+  Getting requirements to build wheel: started
+
+  Getting requirements to build wheel: finished with status 'done'
+
+  Preparing metadata (pyproject.toml): started
+
+  Preparing metadata (pyproject.toml): finished with status 'done'
+
+Building wheels for collected packages: pyspark
+
+  Building wheel for pyspark (pyproject.toml): started
+
+  Building wheel for pyspark (pyproject.toml): finished with status 'done'
+
+  Created wheel for pyspark: filename=pyspark-3.5.8-py2.py3-none-any.whl size=318353049 sha256=88f858be7306308af500fe0f29f82cabdc16ef11d05613cdbfcab456fe2301d9
+
+  Stored in directory: USER_HOME\AppData\Local\Temp\pip-ephem-wheel-cache-ar40bm5u\wheels\30\45\cc\e4f6bf7779aabafe6d974ffa7195e8ce35307720de45453ab2
+
+Successfully built pyspark
+
+Looking in links: c:\Users\hoang\AppData\Local\Temp\tmpbja8neul
+
+Requirement already satisfied: setuptools in e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\.venv.preparing\lib\site-packages (65.5.0)
+
+Requirement already satisfied: pip in e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\.venv.preparing\lib\site-packages (24.0)
+
+Looking in links: e:\HK7\TH_NhapMonBigData\06_BaiTapNhom_GitHub\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\contourpy-1.3.3-cp311-cp311-win_amd64.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 1))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\cycler-0.12.1-py3-none-any.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 2))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\et_xmlfile-2.0.0-py3-none-any.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 3))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\fonttools-4.69.1-cp311-cp311-win_amd64.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 4))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\kiwisolver-1.5.1-cp311-cp311-win_amd64.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 5))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\matplotlib-3.11.2-cp311-cp311-win_amd64.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 6))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\numpy-2.4.6-cp311-cp311-win_amd64.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 7))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\openpyxl-3.1.5-py2.py3-none-any.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 8))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\packaging-26.4-py3-none-any.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 9))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\pandas-3.1.2-cp311-cp311-win_amd64.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 10))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\pillow-13.0.0-cp311-cp311-win_amd64.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 11))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\pip-26.3-py3-none-any.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 12))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\py4j-0.10.9.9-py2.py3-none-any.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 13))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\pyparsing-3.3.3-py3-none-any.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 14))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\pyspark-3.5.8-py2.py3-none-any.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 15))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\python_dateutil-4.0.0-py3-none-any.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 16))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\setuptools-65.5.0-py3-none-any.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 17))
+
+Processing e:\hk7\th_nhapmonbigdata\06_baitapnhom_github\portable_build\review_fix\clean_checkout\portable_build\downloads\wheels\tzdata-2026.6-py2.py3-none-any.whl (from -r GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_build\downloads\requirements-verified.txt (line 18))
+
+Installing collected packages: py4j, tzdata, setuptools, pyspark, pyparsing, pip, pillow, packaging, numpy, kiwisolver, fonttools, et_xmlfile, cycler, python-dateutil, openpyxl, contourpy, pandas, matplotlib
+
+  Attempting uninstall: setuptools
+
+    Found existing installation: setuptools 65.5.0
+
+    Uninstalling setuptools-65.5.0:
+
+      Successfully uninstalled setuptools-65.5.0
+
+  Attempting uninstall: pip
+
+    Found existing installation: pip 24.0
+
+    Uninstalling pip-24.0:
+
+      Successfully uninstalled pip-24.0
+
+Successfully installed contourpy-1.3.3 cycler-0.12.1 et_xmlfile-2.0.0 fonttools-4.69.1 kiwisolver-1.5.1 matplotlib-3.11.2 numpy-2.4.6 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pillow-13.0.0 pip-26.3 py4j-0.10.9.9 pyparsing-3.3.3 pyspark-3.5.8 python-dateutil-4.0.0 setuptools-65.5.0 tzdata-2026.6
+
+Traceback (most recent call last):
+
+  File "GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_support\restore_build_inputs.py", line 96, in <module>
+
+    if __name__=='__main__': main()
+
+                             ^^^^^^
+
+  File "GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_support\restore_build_inputs.py", line 60, in main
+
+    envpython=prepare_environment(ROOT,wheels,hashed,a.simulate_interruption,a.replace_unhealthy)
+
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_support\wheelhouse_integrity.py", line 101, in prepare_environment
+
+    if simulate=='after-install': raise RuntimeError('SIMULATED_INTERRUPTION after install; healthy candidate retained')
+
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+RuntimeError: SIMULATED_INTERRUPTION after install; healthy candidate retained

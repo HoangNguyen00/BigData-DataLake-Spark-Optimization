@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+
+  File "GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_support\restore_build_inputs.py", line 96, in <module>
+
+    if __name__=='__main__': main()
+
+                             ^^^^^^
+
+  File "GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_support\restore_build_inputs.py", line 60, in main
+
+    envpython=prepare_environment(ROOT,wheels,hashed,a.simulate_interruption,a.replace_unhealthy)
+
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "GITHUB_ROOT\portable_build\review_fix\clean_checkout\portable_support\wheelhouse_integrity.py", line 95, in prepare_environment
+
+    if simulate=='after-env-created': raise RuntimeError('SIMULATED_INTERRUPTION after candidate creation; rerun is safe')
+
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+RuntimeError: SIMULATED_INTERRUPTION after candidate creation; rerun is safe

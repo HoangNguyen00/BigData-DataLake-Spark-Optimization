@@ -1,0 +1,51 @@
+python.exe : Setting default log level to "WARN".
+
+At line:6 char:1
+
++ & "$kit/.venv/Scripts/python.exe" "$kit/src/00_check_parquet.py" *> p ...
+
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : NotSpecified: (Setting default log level to "WARN".:String) [], RemoteException
+
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+
+PYTHON=GITHUB_ROOT\portable_build\review_fix\clean_checkout\.venv\Scripts\python.exe
+
+SPARK_VERSION=3.5.8
+
+SPARK_MASTER=local[2]
+
+HADOOP_VERSION=3.3.4
+
+HADOOP_NATIVE_LOADED=True
+
+PARQUET_ROWS=100
+
+PARQUET_ID_SUM=4950
+
++------+-----+
+
+|bucket|count|
+
++------+-----+
+
+|     0|   50|
+
+|     1|   50|
+
++------+-----+
+
+
+
+PARQUET_TEST=PASS
+
+SUCCESS: The process with PID 23652 (child process of PID 28664) has been terminated.
+
+SUCCESS: The process with PID 28664 (child process of PID 7548) has been terminated.
+
+SUCCESS: The process with PID 7548 (child process of PID 10200) has been terminated.

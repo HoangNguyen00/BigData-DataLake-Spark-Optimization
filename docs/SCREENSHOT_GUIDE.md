@@ -26,4 +26,18 @@ Với Bài 3, dùng log mới nhất đã chạy để không phải benchmark l
 | Hinh_23_TopQuocGiaSanPham.png | `Import-Csv results/05_country_sales.csv | Select-Object -First 10 | Format-Table; Import-Csv results/05_product_sales.csv | Select-Object -First 10 | Format-Table` | Top 10 Country, StockCode, Revenue; Units của sản phẩm; DATA RECONCILIATION và PASS trong log chạy | Quốc gia/sản phẩm xếp theo doanh thu, đã đối chiếu Gold |
 | Hinh_24_BieuDoTongHop.png | `Copy-Item results/05_retail_dashboard.png screenshots/Hinh_24_BieuDoTongHop.png` | Ba biểu đồ tháng/quốc gia/sản phẩm, đơn vị GBP | Biểu đồ tổng hợp từ số liệu thực tế |
 
-Sau hình 20, quay về Terminal chính nhấn Enter. Không dừng cluster. Spark UI thường ở 4040 nhưng có thể là 4041 hoặc cổng khác; luôn dùng URL thực được in. Các tab có đường dẫn /jobs/, /stages/, /executors/, /SQL/, /storage/ tương ứng.
+Sau hình 20, quay về Terminal chính nhấn Enter. Không dừng cluster. Spark UI thường ở 4040 nhưng có thể là 4041 hoặc cổng khác; luôn dùng URL thực được in. Các tab có đường dẫn /jobs/, /stages/, /executors/, /SQL/, /storage/ tương ứng.
+
+
+## Hình cần cập nhật sau code review
+
+Giữ nguyên 24 ảnh gốc; người dùng tự chụp/lưu bản mới với tên hoặc thư mục phiên bản mới. Không dùng lệnh Copy-Item đè Hinh_16 cũ trong bảng hướng dẫn lịch sử.
+
+| Hình chuẩn | Nội dung cần chụp mới |
+|---|---|
+| Hinh_13_Cache.png | logs/code_review/03_run.log: cache/no_cache, năm lần đo và chi phí tạo cache, app-20261202133048-0014 |
+| Hinh_14_BroadcastJoin.png | Log mới và results/code_review/03_execution_plans.txt: SortMergeJoin, BroadcastHashJoin BuildRight, BroadcastExchange ở dimension Country/CountryLabel, 38 khóa duy nhất |
+| Hinh_15_AQE.png | AQEShuffleRead coalesced và phân vùng 32 → 1, cùng app mới |
+| Hinh_16_BieuDoToiUuSpark.png | Mở results/code_review/03_optimization_comparison.png, chụp thủ công, giữ ảnh cũ |
+
+Bốn hình 13–16 cần cập nhật để cùng bộ thí nghiệm Bài 3. Hình 20 đối chiếu app-20261202121322-0011: jobs14/stages14/tasks15/executor1/cores2/runtime4135ms/GC83ms. Nếu ảnh 20 dùng phiên khác, chụp lại từ results/04_monitoring_summary.txt. Chưa xác nhận ánh xạ các tên ảnh tự đặt nên không khẳng định ảnh hiện hữu đúng phiên. Các hình khác không bắt buộc thay vì F01–F05. Đọc log mới bằng Get-Content -Encoding UTF8; log không tái tạo UI sống của phiên đã kết thúc.
